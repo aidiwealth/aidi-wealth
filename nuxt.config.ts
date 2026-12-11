@@ -15,7 +15,7 @@ export default defineNuxtConfig({
 app: {
   head: {
     htmlAttrs: { lang: 'en' },
-    title: 'Aidi Wealth — Building real wealth, globally.',
+    title: 'Aidi — Building real wealth, globally.',
     meta: [
       { charset: 'UTF-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1.0' },
@@ -28,37 +28,37 @@ app: {
       {
         name: 'keywords',
         content:
-          'Aidi Wealth, The Aidi Group, wealth management, family office, multi-asset investing, treasury management, T-Bills, ETFs, gold custody, crypto custody, emerging markets wealth, Sacramento wealth management'
+          'Aidi, Aidi Wealth, The Aidi Group, wealth management, family office, multi-asset investing, treasury management, T-Bills, ETFs, gold custody, crypto custody, emerging markets wealth, Sacramento wealth management'
       },
       // Open Graph (Facebook, LinkedIn, iMessage previews, etc.)
       { property: 'og:locale',          content: 'en_US' },
       { property: 'og:type',            content: 'website' },
-      { property: 'og:title',           content: 'Aidi Wealth' },
+      { property: 'og:title',           content: 'Aidi' },
       {
         property: 'og:description',
         content:
           'Build real wealth, globally, across stocks, treasuries, gold and crypto.'
       },
-      { property: 'og:url',             content: 'https://aidiwealth.com/' },
-      { property: 'og:site_name',       content: 'Aidi Wealth' },
-      { property: 'og:image',           content: 'https://aidiwealth.com/og-image.png' },
+      { property: 'og:url',             content: 'https://joinaidi.com/' },
+      { property: 'og:site_name',       content: 'Aidi' },
+      { property: 'og:image',           content: 'https://joinaidi.com/og-image.png' },
       { property: 'og:image:width',     content: '1200' },
       { property: 'og:image:height',    content: '630' },
       { property: 'og:image:type',      content: 'image/png' },
       // Twitter / X cards
       { name: 'twitter:card',           content: 'summary_large_image' },
-      { name: 'twitter:title',          content: 'Aidi Wealth' },
+      { name: 'twitter:title',          content: 'Aidi' },
       {
         name: 'twitter:description',
         content:
           'Build real wealth, globally, across stocks, treasuries, gold and crypto.'
       },
-      { name: 'twitter:image',          content: 'https://aidiwealth.com/og-image.png' }
+      { name: 'twitter:image',          content: 'https://joinaidi.com/og-image.png' }
     ],
     link: [
       { rel: 'icon',             type: 'image/svg+xml', href: '/favicon.svg' },
       { rel: 'apple-touch-icon', href: '/favicon.svg' },
-      { rel: 'canonical',        href: 'https://aidiwealth.com/' },
+      { rel: 'canonical',        href: 'https://joinaidi.com/' },
       { rel: 'preconnect',       href: 'https://fonts.googleapis.com' },
       { rel: 'preconnect',       href: 'https://fonts.gstatic.com', crossorigin: '' },
       {

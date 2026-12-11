@@ -2,5 +2,5 @@
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>
-  <CookieConsent site="aidiwealth.com" />
+  <CookieConsent site="joinaidi.com" />
 </template>

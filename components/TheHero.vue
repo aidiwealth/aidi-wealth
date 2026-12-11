@@ -30,7 +30,7 @@
         Let's begin
       </a>
     </div>
-    <p class="hero-disclosure">Investing involves risk, including loss of principal. Aidi Wealth is part of The Aidi Group; services and disclosures are shared with clients in respective jurisdictions.</p>
+    <p class="hero-disclosure">Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group. Advisory services are provided by Aidi Wealth LLC in the United States and operated by Aidi Technology Limited in Nigeria; disclosures are shared with clients in their jurisdiction.</p>
   </div>
 
   <div class="hero-visual">
