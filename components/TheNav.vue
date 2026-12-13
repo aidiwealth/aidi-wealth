@@ -16,6 +16,8 @@
     <span class="brand-arm">Wealth</span>
   </a>
 
+  <div class="nav-r">
+  <a class="nav-signin" href="https://app.joinaidi.com/login">Sign in</a>
   <a class="nav-cta" href="https://theaidigroup.com" target="_blank" rel="noopener">
     Visit Group
     <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
@@ -23,6 +25,7 @@
       <polyline points="6 3 13 3 13 10"/>
     </svg>
   </a>
+  </div>
   </div>
 </nav>
 </template>
