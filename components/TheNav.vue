@@ -12,8 +12,6 @@
         <path d="M0 0 C29.7 0 59.4 0 90 0 C90 172.26 90 344.52 90 522 C60.3 522 30.6 522 0 522 C0 349.74 0 177.48 0 0 Z " fill="#0C1A2E" transform="translate(1673,401)"/>
       </svg>
     </span>
-    <span class="brand-divider" aria-hidden="true"></span>
-    <span class="brand-arm">Wealth</span>
   </a>
 
   <div class="nav-r">
