@@ -26,11 +26,6 @@
         </div>
         <div>
           <p>We built Aidi so a professional in Lagos or San Jose can trade US stocks, hold dollars and stablecoins and follow a real plan, and a founder anywhere can keep the numbers, the raise and the paperwork current with AI.</p>
-          <dl class="ab-nums">
-            <div><dt>2</dt><dd>products</dd></div>
-            <div><dt>2</dt><dd>home markets</dd></div>
-            <div><dt>1</dt><dd>group behind them</dd></div>
-          </dl>
         </div>
       </section>
 
@@ -63,33 +58,39 @@
         </div>
       </section>
 
-      <!-- 4. Who stands behind it. -->
-      <section class="ab-w ab-sec">
-        <span class="ab-ey">Who we are</span>
-        <div class="ab-facts">
-          <div><span class="k">Part of</span><b>The Aidi Group</b><a href="https://theaidigroup.com" target="_blank" rel="noopener">theaidigroup.com ↗</a></div>
-          <div><span class="k">Where we work</span><b>US, Nigeria and beyond</b><em>People and companies</em></div>
-          <div><span class="k">Talk to us</span><b>Book a call</b><a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">cal.com/joinaidi ↗</a></div>
-          <div><span class="k">Headquarters</span><b>San Jose, California</b><em>6472 Camden Ave, Suite 204</em></div>
+      <!-- 4. Close: start, and who stands behind it, in one navy band. -->
+      <section class="ab-w ab-close">
+        <div class="ab-band">
+          <div class="l">
+            <span class="ab-ey">Start with Aidi</span>
+            <h2>Your money, <em>without borders.</em></h2>
+            <div class="acts">
+              <a class="b1" href="https://app.joinaidi.com/aidi">Let's begin →</a>
+              <a class="b2" href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">Talk to us</a>
+            </div>
+          </div>
+          <ul class="r">
+            <li><span class="k">Part of</span><b>The Aidi Group</b><a href="https://theaidigroup.com" target="_blank" rel="noopener">theaidigroup.com ↗</a></li>
+            <li><span class="k">Where we work</span><b>US, Nigeria and beyond</b></li>
+            <li><span class="k">Headquarters</span><b>San Jose, California</b></li>
+          </ul>
         </div>
-      </section>
-
-      <!-- 5. Close. -->
-      <section class="ab-w ab-end">
-        <h2>Start with <em>Aidi.</em></h2>
-        <div class="hero-actions ab-acts">
-          <button class="btn btn-dark" data-cal-link="joinaidi/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" /></svg>
-            Talk to us
-          </button>
-          <a class="btn btn-dark" href="https://app.joinaidi.com/aidi" style="text-decoration: none;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
-            Let's begin
-          </a>
-        </div>
-        <p class="hero-disclosure ab-disc">Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group; disclosures are shared with clients in their jurisdiction. Aidi Business is software for companies and is not a bank or investment adviser.</p>
       </section>
     </main>
+    <!-- Footer: the Aidi Business footer's lower half, for Aidi. -->
+    <footer class="ab-ft"><div class="ab-w">
+      <div class="fr"><a href="/" aria-label="Aidi home"><img src="/business/aidi-wordmark.svg" alt="Aidi"></a>
+        <div class="soc"><a href="https://x.com/theaidigroup" target="_blank" rel="noopener" aria-label="Aidi on X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/theaidigroup" target="_blank" rel="noopener" aria-label="Aidi on LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5M3 9.5h4v11H3zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5v4.9h-4z" fill="currentColor"/></svg></a><a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener" aria-label="Book a call"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div></div>
+      <div class="lg"><label><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><select aria-label="Country"><option>United States</option><option>Nigeria</option><option>Others</option></select></label>
+        <a href="https://app.joinaidi.com/legal/terms">Terms of Service</a><a href="https://app.joinaidi.com/legal/privacy">Privacy Policy</a><a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">Contact support</a></div>
+      <div class="sm">
+        <p>© {{ new Date().getFullYear() }} The Aidi Group. All rights reserved.</p>
+        <p>Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group; disclosures are shared with clients in their jurisdiction. Nothing on this site is personal investment, tax or legal advice.</p>
+        <p>Aidi Business is software for companies. It is not a bank or investment adviser and does not offer, sell or solicit securities.</p>
+        <p>Third-party names and trademarks belong to their owners and are used for identification only.</p>
+        <p>For any questions, <a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">book a call</a> or write to Aidi at 6472 Camden Ave, Suite 204, San Jose, CA 95120, US.</p>
+      </div>
+    </div></footer>
   </div>
 </template>
 
@@ -121,9 +122,7 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .ab-fc em { font-style: normal; font-size: .76rem; color: #6b6b6b; } .ab-fc em.up { color: #2e7d4f; font-weight: 600; }
 .ab-story { display: grid; grid-template-columns: 1.1fr .9fr; gap: 72px; align-items: end; padding-top: 130px; }
 .ab-story h2 { font-size: clamp(2.2rem, 3.6vw, 3.4rem); line-height: 1.08; }
-.ab-story p { font-size: 1.02rem; line-height: 1.75; color: var(--ink-soft); margin: 0 0 30px; }
-.ab-nums { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; border-top: 1px solid #e7e7e4; }
-.ab-nums div { padding-top: 18px; } .ab-nums dt { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; font-weight: 300; line-height: 1; } .ab-nums dd { margin: 6px 0 0; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-muted); }
+.ab-story p { font-size: 1.02rem; line-height: 1.75; color: var(--ink-soft); margin: 0; }
 .ab-sec { padding-top: 120px; }
 .ab-h2 { font-size: clamp(2.4rem, 4.4vw, 4rem); line-height: 1.02; margin: -4px 0 40px; }
 .ab-bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 300px 300px 220px; gap: 14px; }
@@ -151,15 +150,20 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .bz svg { grid-column: 2; grid-row: 1 / span 3; width: 100%; height: 100%; } .bz .ar { fill: rgba(28,84,125,.14); } .bz .lnp { fill: none; stroke: #1c547d; stroke-width: 2.2; stroke-dasharray: 420; stroke-dashoffset: 420; animation: abdraw 2.4s .3s ease forwards; }
 @keyframes abdraw { to { stroke-dashoffset: 0; } }
 .bz .st { align-self: end; font-size: .86rem; color: var(--ink-soft); } .bz .st b { color: var(--ink); }
-.ab-facts { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #e7e7e4; }
-.ab-facts div { padding: 26px 22px 0 0; display: flex; flex-direction: column; gap: 4px; } .ab-facts div + div { padding-left: 22px; border-left: 1px solid #e7e7e4; }
-.ab-facts .k { font-size: .66rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-muted); }
-.ab-facts b { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.6rem; line-height: 1.2; }
-.ab-facts em, .ab-facts a { font-style: normal; font-size: .85rem; color: var(--ink-soft); text-decoration: none; } .ab-facts a:hover { color: var(--blue); }
-.ab-end { padding-top: 130px; padding-bottom: 90px; text-align: center; }
-.ab-end h2 { font-size: clamp(2.6rem, 4.6vw, 4.2rem); line-height: 1; }
-.ab-acts { justify-content: center; margin: 30px 0 0 !important; }
-.ab-disc { max-width: 640px !important; margin: 48px auto 0 !important; }
+.ab-close { padding-top: 120px; padding-bottom: 90px; }
+.ab-band { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 56px; align-items: center; background: var(--ink); color: #fff; padding: 64px 56px; }
+.ab-band::after { content: ""; position: absolute; right: -140px; top: -140px; width: 420px; height: 420px; border-radius: 50% !important; background: radial-gradient(closest-side, rgba(161,189,212,.22), rgba(161,189,212,0)); pointer-events: none; }
+.ab-band .ab-ey { color: #a1bdd4; } .ab-band h2 { font-size: clamp(2.4rem, 4.2vw, 3.8rem); line-height: 1.02; color: #fff; } .ab-band h2 em { color: #a1bdd4; }
+.ab-band .acts { display: flex; gap: 10px; margin-top: 30px; flex-wrap: wrap; } .ab-band .acts a { padding: 14px 22px; font-size: .92rem; font-weight: 600; text-decoration: none; border: 1px solid #fff; transition: background .2s, color .2s; }
+.ab-band .b1 { background: #fff; color: var(--ink); } .ab-band .b1:hover { background: #a1bdd4; border-color: #a1bdd4; } .ab-band .b2 { color: #fff; } .ab-band .b2:hover { background: rgba(255,255,255,.1); }
+.ab-band .r { position: relative; z-index: 1; list-style: none; margin: 0; padding: 0; } .ab-band .r li { display: flex; flex-direction: column; gap: 3px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,.14); } .ab-band .r li:last-child { border-bottom: 1px solid rgba(255,255,255,.14); }
+.ab-band .k { font-size: .64rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9fb0c9; } .ab-band .r b { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.55rem; } .ab-band .r a { font-size: .84rem; color: #c9d6e4; text-decoration: none; } .ab-band .r a:hover { color: #fff; }
+.ab-ft { padding: 0 0 70px; }
+.ab-ft .fr { display: flex; justify-content: space-between; align-items: center; padding-bottom: 28px; border-bottom: 1px solid #e7e7e4; } .ab-ft .fr img { height: 26px; width: auto; display: block; }
+.ab-ft .soc { display: flex; gap: 10px; } .ab-ft .soc a { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #dcdcd8; color: var(--ink); transition: background .2s, color .2s; } .ab-ft .soc a:hover { background: var(--ink); color: #fff; } .ab-ft .soc :deep(svg) { width: 17px; height: 17px; }
+.ab-ft .lg { display: flex; align-items: center; gap: 34px; flex-wrap: wrap; padding: 34px 0 30px; font-size: .95rem; } .ab-ft .lg label { display: flex; align-items: center; gap: 8px; color: var(--ink); } .ab-ft .lg select { font: inherit; border: 0; background: none; color: var(--ink); padding-right: 6px; cursor: pointer; }
+.ab-ft .lg a { color: var(--ink); text-decoration: none; } .ab-ft .lg a:hover { text-decoration: underline; }
+.ab-ft .sm p { margin: 0 0 14px; max-width: 980px; font-size: .84rem; line-height: 1.65; color: #6b6b6b; } .ab-ft .sm a { color: var(--blue); }
 @media (prefers-reduced-motion: reduce) { .ab * { animation: none !important; } .bz .lnp { stroke-dashoffset: 0; } .sw .k1 { opacity: 1; } }
-@media (max-width: 960px) { .ab-hero { padding-top: 120px; } .ab-film { aspect-ratio: 4 / 3; } .ab-fc { display: none; } .ab-story, .ab-bento, .ab-facts { grid-template-columns: 1fr; } .ab-bento { grid-template-rows: none; } .b1, .b4, .b5 { grid-column: auto; } .ln { grid-template-columns: 1fr 1fr; } .bt { min-height: 260px; } .bz { display: flex; } .ab-facts div + div { padding-left: 0; border-left: 0; } .ab-story { gap: 30px; } }
+@media (max-width: 960px) { .ab-hero { padding-top: 120px; } .ab-film { aspect-ratio: 4 / 3; } .ab-fc { display: none; } .ab-story, .ab-bento, .ab-band { grid-template-columns: 1fr; } .ab-band { padding: 40px 28px; } .ab-bento { grid-template-rows: none; } .b1, .b4, .b5 { grid-column: auto; } .ln { grid-template-columns: 1fr 1fr; } .bt { min-height: 260px; } .bz { display: flex; } .ab-story { gap: 30px; } .ab-ft .fr { flex-wrap: wrap; gap: 16px; } }
 </style>
