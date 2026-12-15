@@ -131,22 +131,24 @@
 .mp-feed ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; } .mp-feed li { display: flex; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.08); animation: mpin .6s ease both; }
 @keyframes mpin { from { opacity: 0; transform: translateY(-14px); } }
 .mp-feed li i { width: 28px; height: 28px; display: grid; place-items: center; font-style: normal; font-size: 13px; background: rgba(255,255,255,.08); } .mp-feed li i.in { color: #9fe0b8; } .mp-feed li span { flex: 1; display: flex; flex-direction: column; } .mp-feed li b { font-size: 13.5px; } .mp-feed li em { font-style: normal; font-size: 11.5px; color: #9fb0c9; } .mp-feed li strong { font-size: 14px; font-variant-numeric: tabular-nums; } .mp-feed li strong.in { color: #9fe0b8; }
-.mp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.mp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.mp-t .vis { margin-top: 0 !important; }
 .mp-t .vis { height: 220px; background: var(--m); border: 1px solid var(--r); display: grid; place-items: center; position: relative; overflow: hidden; margin-bottom: 20px; transition: box-shadow .3s; } .mp-t:hover .vis { box-shadow: 0 30px 50px -36px rgba(12,26,46,.5); }
 .nh .mp-t h3 { margin: 8px 0 0; font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; font-size: 1.75rem; line-height: 1.15; color: var(--n); }
-.rc .acc { display: grid; grid-template-columns: auto auto; gap: 6px 18px; background: #fff; border: 1px solid var(--r); padding: 16px 18px; font-size: 13px; box-shadow: 0 20px 40px -30px rgba(12,26,46,.5); } .rc .acc span { color: var(--g); } .rc .acc b { font-variant-numeric: tabular-nums; color: var(--n); }
-.rc .ping { position: absolute; right: 16px; top: 16px; background: #e8f5ee; color: #2e7d4f; font-weight: 700; font-size: 13px; padding: 6px 10px; animation: mpping 3.2s ease-in-out infinite; } @keyframes mpping { 0%, 100% { opacity: 0; transform: translateY(10px); } 20%, 70% { opacity: 1; transform: none; } }
-.cv { background: var(--n) !important; border-color: var(--n) !important; } .cv .g-swap { margin: 0; }
-.py ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; width: 78%; } .py li { display: flex; justify-content: space-between; align-items: center; background: #fff; border: 1px solid var(--r); padding: 11px 14px; font-size: 13.5px; } .py li b { color: var(--n); font-weight: 600; }
-.py em { font-style: normal; font-size: 11.5px; font-weight: 600; padding: 3px 8px; } .py .s1 { background: #e8f5ee; color: #2e7d4f; } .py .s2 { background: #eaf1f8; color: #1c547d; animation: nhblink 1.4s infinite; } .py .s3 { background: #fdf3e4; color: #a5620f; }
-.mp-sg { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--r); } .mp-sg div { display: flex; flex-direction: column; gap: 4px; padding: 26px 20px 0 0; } .mp-sg div + div { padding-left: 20px; border-left: 1px solid var(--r); }
-.mp-sg svg { width: 26px; height: 26px; color: #1c547d; margin-bottom: 10px; } .mp-sg b { font-size: 16px; color: var(--n); } .mp-sg span { font-size: 14px; color: var(--g); }
-.mp-steps { list-style: none; counter-reset: s; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); position: relative; }
-.mp-steps::before { content: ""; position: absolute; left: 16px; right: 33%; top: 16px; height: 1px; background: linear-gradient(90deg, #1c547d, #a1bdd4); transform-origin: left; animation: mpline 2s ease both; } @keyframes mpline { from { transform: scaleX(0); } }
-.mp-steps li { counter-increment: s; position: relative; padding-top: 48px; display: flex; flex-direction: column; gap: 2px; } .mp-steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; background: var(--n); color: #fff; font-size: 13px; font-weight: 600; display: grid; place-items: center; }
+.mp-rc .acc { display: grid; grid-template-columns: auto auto; gap: 6px 18px; background: #fff; border: 1px solid var(--r); padding: 16px 18px; font-size: 13px; box-shadow: 0 20px 40px -30px rgba(12,26,46,.5); } .mp-rc .acc span { color: var(--g); } .mp-rc .acc b { font-variant-numeric: tabular-nums; color: var(--n); }
+.mp-rc .ping { position: absolute; right: 16px; top: 16px; background: #e8f5ee; color: #2e7d4f; font-weight: 700; font-size: 13px; padding: 6px 10px; animation: mpping 3.2s ease-in-out infinite; } @keyframes mpping { 0%, 100% { opacity: 0; transform: translateY(10px); } 20%, 70% { opacity: 1; transform: none; } }
+.mp-cv { background: var(--n) !important; border-color: var(--n) !important; } .mp-cv .g-swap { margin: 0; }
+.mp-py ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; width: 78%; } .mp-py li { display: flex; justify-content: space-between; align-items: center; background: #fff; border: 1px solid var(--r); padding: 11px 14px; font-size: 13.5px; } .mp-py li b { color: var(--n); font-weight: 600; }
+.mp-py em { font-style: normal; font-size: 11.5px; font-weight: 600; padding: 3px 8px; } .mp-py .s1 { background: #e8f5ee; color: #2e7d4f; } .mp-py .s2 { background: #eaf1f8; color: #1c547d; animation: nhblink 1.4s infinite; } .mp-py .s3 { background: #fdf3e4; color: #a5620f; }
+.mp-sg { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.mp-sg div { display: flex; flex-direction: column; gap: 4px; padding: 26px 24px; background: var(--m); border: 1px solid var(--r); }
+.mp-sg svg { width: 26px; height: 26px; color: #1c547d; margin-bottom: 12px; } .mp-sg b { font-size: 16px; color: var(--n); } .mp-sg span { font-size: 14px; color: var(--g); }
+.mp-steps { list-style: none; counter-reset: s; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; position: relative; }
+.mp-steps::before { content: ""; position: absolute; left: 0; right: 0; top: 16px; height: 1px; background: linear-gradient(90deg, #1c547d, #a1bdd4); transform-origin: left; animation: mpline 2s ease both; } @keyframes mpline { from { transform: scaleX(0); } }
+.mp-steps li { counter-increment: s; position: relative; padding-top: 50px; display: flex; flex-direction: column; gap: 2px; } .mp-steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; background: var(--n); color: #fff; font-size: 13px; font-weight: 600; display: grid; place-items: center; box-shadow: 0 0 0 6px #fff; }
 .mp-steps b { font-size: 17px; color: var(--n); } .mp-steps span { font-size: 14px; color: var(--g); }
 .mp-disc { max-width: 680px; margin: 36px auto 0; font-size: 12px; line-height: 1.6; color: var(--g); }
-@media (max-width: 960px) { .mp-hg, .mp-grid { grid-template-columns: 1fr; } .mp-sg { grid-template-columns: 1fr 1fr; } .mp-sg div:nth-child(3) { padding-left: 0; border-left: 0; } .mp-steps { grid-template-columns: 1fr; gap: 20px; } .mp-steps::before { display: none; } .mp-sub br { display: none; } }
+@media (max-width: 960px) { .mp-hg, .mp-grid { grid-template-columns: 1fr; } .mp-sg { grid-template-columns: 1fr 1fr; } .mp-steps { grid-template-columns: 1fr; gap: 20px; } .mp-steps::before { display: none; } .mp-sub br { display: none; } }
 </style>
 </head>
 <body class="f"><header class="f-hd"><div class="f-w">
@@ -177,15 +179,15 @@
 <section class="nh-sec mp-three"><div class="nh-w">
   <div class="mp-grid">
     <div class="mp-t">
-      <div class="vis rc"><div class="acc"><span>Routing</span><b>021 000 021</b><span>Account</span><b>•••• 4821</b><span>USDC</span><b>0x8f3a…c21e</b></div><span class="ping">+$42,000</span></div>
+      <div class="vis mp-rc"><div class="acc"><span>Routing</span><b>021 000 021</b><span>Account</span><b>•••• 4821</b><span>USDC</span><b>0x8f3a…c21e</b></div><span class="ping">+$42,000</span></div>
       <span class="nh-lab">Receive</span><h3>From investors and customers.</h3>
     </div>
     <div class="mp-t">
-      <div class="vis cv"><div class="g-swap"><span class="c u">$<small>USD</small></span><span class="ar"><i class="r">→</i><i class="l">←</i></span><span class="cy"><span class="c k1">◎<small>USDC</small></span><span class="c k2">₮<small>USDT</small></span><span class="c k3">₦<small>NGN</small></span></span></div></div>
+      <div class="vis mp-cv"><div class="g-swap"><span class="c u">$<small>USD</small></span><span class="ar"><i class="r">→</i><i class="l">←</i></span><span class="cy"><span class="c k1">◎<small>USDC</small></span><span class="c k2">₮<small>USDT</small></span><span class="c k3">₦<small>NGN</small></span></span></div></div>
       <span class="nh-lab">Convert</span><h3>Dollars and stablecoins, in minutes.</h3>
     </div>
     <div class="mp-t">
-      <div class="vis py"><ul><li><b>Design team</b><em class="s1">Paid</em></li><li><b>Lagos office</b><em class="s2">Sending</em></li><li><b>Legal fees</b><em class="s3">Scheduled</em></li></ul></div>
+      <div class="vis mp-py"><ul><li><b>Design team</b><em class="s1">Paid</em></li><li><b>Lagos office</b><em class="s2">Sending</em></li><li><b>Legal fees</b><em class="s3">Scheduled</em></li></ul></div>
       <span class="nh-lab">Pay</span><h3>Teams, suppliers and lawyers.</h3>
     </div>
   </div>
