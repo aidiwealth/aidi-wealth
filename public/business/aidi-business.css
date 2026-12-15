@@ -74,7 +74,7 @@
 @media (max-width: 860px) { .ab-vids .f-w { grid-template-columns: 1fr; } .vfc p { font-size: 24px; } }
 
 /* Footer: Funding column (Aidi Ventures, as Mercury lists Venture Debt). */
-@media (min-width: 1101px) { .f-fcols { grid-template-columns: repeat(7, minmax(0, 1fr)) !important; } }
+@media (min-width: 1101px) { .f-fcols { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; } }
 .av-x { font-size: 12px; color: #8a94a3; }
 
 /* Type as on theaidigroup.com: Cormorant Garamond headings (regular, accent words in italic blue), Instrument Sans text. */

@@ -14,24 +14,34 @@
     </span>
   </a>
 
+  <div class="nav-c" aria-label="Main">
+    <NuxtLink to="/" class="nav-l" :class="{ on: route.path === '/' }">Individuals</NuxtLink>
+    <a href="/business/" class="nav-l">Business</a>
+    <a href="/about" class="nav-l">About us</a>
+  </div>
+
   <div class="nav-r">
-  <a class="nav-signin" href="/business/">For business</a>
   <a class="nav-signin" href="https://app.joinaidi.com/login">Sign in</a>
-  <a class="nav-cta" href="https://theaidigroup.com" target="_blank" rel="noopener">
-    Visit Group
-    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
-      <line x1="3" y1="13" x2="13" y2="3"/>
-      <polyline points="6 3 13 3 13 10"/>
-    </svg>
-  </a>
+  <a class="nav-go" href="https://app.joinaidi.com/aidi">Get started</a>
   </div>
   </div>
 </nav>
 </template>
 
 <script setup lang="ts">
+const route = useRoute()
 const scrolled = ref(false)
 const onScroll = (): void => { scrolled.value = window.scrollY > 10 }
 onMounted(() => { onScroll(); window.addEventListener('scroll', onScroll, { passive: true }) })
 onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 </script>
+
+<style scoped>
+.nav-inner { position: relative; }
+.nav-c { position: absolute; left: 50%; transform: translateX(-50%); display: flex; gap: 30px; }
+.nav-l { font-size: .84rem; font-weight: 500; color: #5b6675; text-decoration: none; letter-spacing: .01em; padding: 6px 0; border-bottom: 1px solid transparent; transition: color .2s, border-color .2s; }
+.nav-l:hover, .nav-l.on { color: var(--ink); } .nav-l.on { border-bottom-color: var(--ink); }
+.nav-go { display: inline-flex; align-items: center; padding: 10px 16px; background: var(--ink); color: #fff; font-size: .8rem; font-weight: 600; text-decoration: none; margin-right: 65px; transition: background .2s; }
+.nav-go:hover { background: var(--gold); }
+@media (max-width: 760px) { .nav-c { position: static; transform: none; gap: 16px; } .nav-c .nav-l:last-child { display: none; } .nav-r .nav-signin { display: none; } .nav-go { margin-right: 0; padding: 8px 12px; } }
+</style>
