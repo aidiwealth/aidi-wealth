@@ -195,7 +195,7 @@
       var html = '', list = chats.filter(function (c) { return c.msgs && c.msgs.length; });
       if (t === 'home') {
         var recent = list[0];
-        html = '<div class="fa-home"><div class="fa-hero"><div class="fa-top"><img src="/aidi-wordmark-light.svg" alt="Aidi">' + close + '</div><h2><span>Hello there.</span>How can we help?</h2></div><div class="fa-body">' +
+        html = '<div class="fa-home"><div class="fa-hero"><div class="fa-top"><img src="/business/aidi-wordmark-light.svg" alt="Aidi">' + close + '</div><h2><span>Hello there.</span>How can we help?</h2></div><div class="fa-body">' +
           '<button type="button" class="fa-card fa-ask" data-new><span><b>Ask a question</b><span>Aidi Business AI can help, any time</span></span><i>' + I.send + '</i></button>' +
           (recent ? '<div class="fa-card fa-recent"><p class="fa-k">Recent conversation</p>' + row(recent) + '</div>' : '') +
           '<a class="fa-card fa-team" href="mailto:' + SUPPORT + '"><span class="fa-av sm lt">' + I.mail + '</span><span><b>Talk to the team</b><span>Email ' + SUPPORT + '</span></span><i>' + I.go + '</i></a>' +
@@ -275,7 +275,7 @@
     var PASS = 'fv_ask_pass';
     function send(c, token, done) {
       var pass = ''; try { pass = sessionStorage.getItem(PASS) || ''; } catch (e) {}
-      var body = { messages: c.msgs.slice(-13).map(function (m) { return { role: m.role, text: m.text }; }) };
+      var body = { site: 'business', messages: c.msgs.slice(-13).map(function (m) { return { role: m.role, text: m.text }; }) };
       if (pass) body.pass = pass; if (token) body.turnstile = token;
       // text/plain keeps this a simple request (no CORS preflight); the server reads the JSON body.
       fetch(API, { method: 'POST', headers: { 'content-type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(body) })

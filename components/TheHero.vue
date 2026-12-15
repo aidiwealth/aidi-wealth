@@ -4,12 +4,12 @@
 
   <div class="hero-text">
     <h1 class="hero-title">
-      Building <em>real</em><br>
-      wealth, globally.
+      Wealth, <em>without</em><br>
+      borders.
     </h1>
 
     <p class="hero-tag">
-      Empowering professionals, families, and businesses to grow wealth without the million-dollar entry barrier of traditional investment offices.
+      Trade US stocks, hold dollars and stablecoins, and follow a plan built with an adviser and AI, for professionals and families anywhere.
     </p>
 
     <div class="hero-actions">
@@ -30,7 +30,7 @@
         Let's begin
       </a>
     </div>
-    <p class="hero-disclosure">Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group. Advisory services are provided by Aidi Wealth LLC in the United States and operated by Aidi Technology Limited in Nigeria; disclosures are shared with clients in their jurisdiction. <a href="/business/">Aidi Business</a>, software for companies, is provided by the same two companies and is not a bank or investment adviser.</p>
+    <p class="hero-disclosure">Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group. Advisory services are provided by Aidi Wealth LLC in the United States and operated by Aidi Technology Limited in Nigeria; disclosures are shared with clients in their jurisdiction. <a href="/business/" target="_blank" rel="noopener">Aidi Business</a>, software for companies, is provided by the same two companies and is not a bank or investment adviser.</p>
   </div>
 
   <div class="hero-visual">
@@ -41,14 +41,9 @@
       <div class="video-tint" aria-hidden="true"></div>
       <div class="video-shade" aria-hidden="true"></div>
 
-      <div class="video-tag">
-        <span class="dot" aria-hidden="true"></span>
-        Multi&#8209;Asset
-      </div>
-
       <div class="video-caption">
         <p class="video-caption-text">
-          Stocks, treasuries, gold &amp; digital assets &mdash; one investment office, no million&#8209;dollar minimum.
+          Trade US stocks, ETFs &amp; digital assets on your own terms.
         </p>
       </div>
     </div>

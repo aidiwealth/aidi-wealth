@@ -7,8 +7,8 @@ export default defineNuxtConfig({
   compatibilityDate: '2024-11-01',
   devtools: { enabled: true },
 
-  // joinaidi.com/business and /about are static files in public/; the prerender crawler must not treat its links as Nuxt pages.
-  nitro: { prerender: { ignore: ['/business', '/about'] } },
+  // joinaidi.com/business is static files in public/business; the prerender crawler must not treat its links as Nuxt pages.
+  nitro: { prerender: { ignore: ['/business'] } },
 
   // Global CSS — same brand tokens & sections from the source HTML
   css: ['~/assets/css/main.css', '~/assets/css/aidi-group.css'],
@@ -18,7 +18,7 @@ export default defineNuxtConfig({
 app: {
   head: {
     htmlAttrs: { lang: 'en' },
-    title: 'Aidi — Building real wealth, globally.',
+    title: 'Aidi — Wealth, without borders.',
     meta: [
       { charset: 'UTF-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1.0' },
@@ -26,7 +26,7 @@ app: {
       {
         name: 'description',
         content:
-          'Invest in Stocks & ETFs, Treasury & Cash, Gold and Crypto — one investment office, institutional infrastructure.'
+          'Trade US stocks, hold dollars and stablecoins, and follow a plan built with an adviser and AI. Aidi, from The Aidi Group.'
       },
       {
         name: 'keywords',
@@ -40,7 +40,7 @@ app: {
       {
         property: 'og:description',
         content:
-          'Build real wealth, globally, across stocks, treasuries, gold and crypto.'
+          'Wealth, without borders: US stocks, dollars and stablecoins, and a plan built with an adviser and AI.'
       },
       { property: 'og:url',             content: 'https://joinaidi.com/' },
       { property: 'og:site_name',       content: 'Aidi' },
@@ -54,7 +54,7 @@ app: {
       {
         name: 'twitter:description',
         content:
-          'Build real wealth, globally, across stocks, treasuries, gold and crypto.'
+          'Wealth, without borders: US stocks, dollars and stablecoins, and a plan built with an adviser and AI.'
       },
       { name: 'twitter:image',          content: 'https://joinaidi.com/og-image.png' }
     ],
@@ -67,8 +67,11 @@ app: {
       {
         rel: 'stylesheet',
         href: 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Instrument+Sans:wght@400;500;600&display=swap'
-      }
-    ]
+      },
+      // Aidi AI, the chat in the corner (the same messenger as Aidi Business, answering about Aidi only)
+      { rel: 'stylesheet', href: '/aidi-ai.css' }
+    ],
+    script: [{ src: '/aidi-ai.js', defer: true }]
   }
 }
 })

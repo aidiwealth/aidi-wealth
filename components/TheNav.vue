@@ -16,8 +16,8 @@
 
   <div class="nav-c" aria-label="Main">
     <NuxtLink to="/" class="nav-l" :class="{ on: route.path === '/' }">Individuals</NuxtLink>
-    <a href="/business/" class="nav-l">Business</a>
-    <a href="/about" class="nav-l">About us</a>
+    <a href="/business/" class="nav-l" target="_blank" rel="noopener">Business</a>
+    <NuxtLink to="/about" class="nav-l" :class="{ on: route.path.startsWith('/about') }">About us</NuxtLink>
   </div>
 
   <div class="nav-r">
