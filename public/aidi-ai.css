@@ -1,4 +1,4 @@
-:root{--f-deep:#1c547d;--f-grey2:#f4f6f9;--f-ink:#14161a;--f-mute:#6b7280;--f-navy:#0c1a2e;--f-rule:#e2e5eb}@keyframes fPulse{0%,100%{opacity:1}50%{opacity:.35}}.fa,.fa *{box-sizing:border-box;font-family:"Instrument Sans",system-ui,sans-serif}
+:root{--f-deep:#1c547d;--f-grey2:#f4f6f9;--f-ink:#14161a;--f-mute:#6b7280;--f-navy:#0c1a2e;--f-rule:#e2e5eb}@keyframes fPulse{0%,100%{opacity:1}50%{opacity:.35}}.fa{zoom:.8587}.fa,.fa *{box-sizing:border-box;font-family:"Instrument Sans",system-ui,sans-serif}
 /* Ask Aidi Business AI messenger */
 .fa{position:fixed;right:22px;bottom:22px;z-index:80;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;align-items:flex-end;gap:14px}
 .fa svg{width:20px;height:20px;display:block}
