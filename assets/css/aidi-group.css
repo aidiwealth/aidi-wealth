@@ -43,7 +43,7 @@ body::before, body::after { display: none; }
 :root { --max: 1376px; --gutter: 32px; }
 .nav { padding: 0 !important; } .nav-inner { height: 68px; }
 .brand-mark { width: 60px !important; height: 24px !important; }
-.hero { padding-top: 110px !important; }
+.hero { padding-top: 180px !important; }
 .hero-title { font-size: clamp(2.8rem, 5.4vw, 4.6rem) !important; line-height: 1.04 !important; letter-spacing: -.02em !important; }
 .hero-tag { font-size: 18px !important; line-height: 1.6 !important; max-width: 500px !important; color: #1f1f1f; }
 .btn, .btn-dark { font-size: 16px !important; }
