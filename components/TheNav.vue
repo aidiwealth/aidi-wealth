@@ -38,10 +38,11 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 
 <style scoped>
 .nav-inner { position: relative; }
-.nav-c { position: absolute; left: 50%; transform: translateX(-50%); display: flex; gap: 30px; }
-.nav-l { font-size: .84rem; font-weight: 500; color: #5b6675; text-decoration: none; letter-spacing: .01em; padding: 6px 0; border-bottom: 1px solid transparent; transition: color .2s, border-color .2s; }
+.nav-c { position: absolute; left: 50%; transform: translateX(-50%); display: flex; gap: 36px; }
+.nav-signin { font-size: 15px !important; }
+.nav-l { font-size: 15px; font-weight: 500; color: #5b6675; text-decoration: none; letter-spacing: .01em; padding: 6px 0; border-bottom: 1px solid transparent; transition: color .2s, border-color .2s; }
 .nav-l:hover, .nav-l.on { color: var(--ink); } .nav-l.on { border-bottom-color: var(--ink); }
-.nav-go { display: inline-flex; align-items: center; padding: 10px 16px; background: var(--ink); color: #fff; font-size: .8rem; font-weight: 600; text-decoration: none; margin-right: 65px; transition: background .2s; }
+.nav-go { display: inline-flex; align-items: center; padding: 11px 18px; background: var(--ink); color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; margin-right: 65px; transition: background .2s; }
 .nav-go:hover { background: var(--gold); }
 @media (max-width: 760px) { .nav-c { position: static; transform: none; gap: 16px; } .nav-c .nav-l:last-child { display: none; } .nav-r .nav-signin { display: none; } .nav-go { margin-right: 0; padding: 8px 12px; } }
 </style>
