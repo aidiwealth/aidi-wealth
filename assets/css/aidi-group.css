@@ -39,7 +39,7 @@ body::before, body::after { display: none; }
 .hero-disclosure { margin-top: 28px; max-width: 46ch; font-size: 11px; line-height: 1.6; color: #6b6b6b; }
 .hero-disclosure a { color: inherit; text-decoration: underline; }
 
-/* Type and spacing as on joinaidi.com/business (both pages use zoom .79). */
+/* Type and spacing as on business.joinaidi.com (both pages use zoom .79). */
 :root { --max: 1376px; --gutter: 32px; }
 .nav { padding: 0 !important; } .nav-inner { height: 68px; }
 .brand-mark { width: 60px !important; height: 24px !important; }

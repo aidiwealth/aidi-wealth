@@ -10,7 +10,7 @@
     ['Trading', 'What can I trade with Aidi?'], ['Aidi Money', 'What is Aidi Money?'], ['Linked accounts', 'Can I see my other banks and brokerages in Aidi?'],
     ['Your plan', 'How does the wealth plan work?'], ['Safety', 'How is my money kept safe?']
   ];
-  var LINKS = [['Get started', 'https://app.joinaidi.com/aidi'], ['Sign in', 'https://app.joinaidi.com/login'], ['About Aidi', '/about'], ['Aidi Business', '/business/']];
+  var LINKS = [['Get started', 'https://app.joinaidi.com/aidi'], ['Sign in', 'https://app.joinaidi.com/login'], ['About Aidi', '/about'], ['Aidi Business', 'https://business.joinaidi.com/']];
   var I = {
     spark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM18.5 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z" fill="currentColor"/></svg>',
     chat: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 10.5c1.9 1.6 5.1 1.6 7 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
@@ -96,7 +96,7 @@
       var html = '', list = chats.filter(function (c) { return c.msgs && c.msgs.length; });
       if (t === 'home') {
         var recent = list[0];
-        html = '<div class="fa-home"><div class="fa-hero"><div class="fa-top"><img src="/business/aidi-wordmark-light.svg" alt="Aidi">' + close + '</div><h2><span>Hello there.</span>How can we help?</h2></div><div class="fa-body">' +
+        html = '<div class="fa-home"><div class="fa-hero"><div class="fa-top"><img src="/aidi-wordmark-light.svg" alt="Aidi">' + close + '</div><h2><span>Hello there.</span>How can we help?</h2></div><div class="fa-body">' +
           '<button type="button" class="fa-card fa-ask" data-new><span><b>Ask a question</b><span>Aidi AI can help, any time</span></span><i>' + I.send + '</i></button>' +
           (recent ? '<div class="fa-card fa-recent"><p class="fa-k">Recent conversation</p>' + row(recent) + '</div>' : '') +
           '<a class="fa-card fa-team" href="https://' + SUPPORT + '"><span class="fa-av sm lt">' + I.mail + '</span><span><b>Talk to the team</b><span>Book a call</span></span><i>' + I.go + '</i></a>' +

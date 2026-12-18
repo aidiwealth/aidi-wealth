@@ -31,7 +31,7 @@
     line-height:1.5;
     font-feature-settings:"ss01","cv11";
   }
-  /* Same scale as joinaidi.com/business */
+  /* Same scale as business.joinaidi.com */
   html{zoom:.79}
 
   body::before{

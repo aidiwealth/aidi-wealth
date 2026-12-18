@@ -50,7 +50,7 @@
             <span class="k">Accounts elsewhere</span><h3>Banks and brokerages in one view.</h3>
             <div class="ln"><span v-for="a in linked" :key="a"><i />{{ a }}</span></div>
           </a>
-          <a class="bt b5 bz" href="/business/" target="_blank" rel="noopener">
+          <a class="bt b5 bz" href="https://business.joinaidi.com/" target="_blank" rel="noopener">
             <span class="k">Aidi Business ↗</span><h3>An AI operating system for companies.</h3>
             <svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path class="ar" d="M0 64 C30 62 50 55 80 56 S130 46 160 44 S210 32 240 26 S280 16 300 10 L300 80 L0 80Z" /><path class="lnp" d="M0 64 C30 62 50 55 80 56 S130 46 160 44 S210 32 240 26 S280 16 300 10" /></svg>
             <span class="st">MRR <b>$84.2k</b> · Runway <b>21 mo</b></span>
@@ -58,7 +58,7 @@
         </div>
       </section>
 
-      <!-- 4. Close: as on joinaidi.com/business, a centred line and two buttons. -->
+      <!-- 4. Close: as on business.joinaidi.com, a centred line and two buttons. -->
       <section class="ab-w ab-close">
         <h2>Start with Aidi.<br><em>Your money, without borders.</em></h2>
         <div class="acts">
@@ -69,7 +69,7 @@
     </main>
     <!-- Footer: the Aidi Business footer's lower half, for Aidi. -->
     <footer class="ab-ft"><div class="ab-w">
-      <div class="fr"><a href="/" aria-label="Aidi home"><img src="/business/aidi-wordmark.svg" alt="Aidi"></a>
+      <div class="fr"><a href="/" aria-label="Aidi home"><img src="/aidi-wordmark.svg" alt="Aidi"></a>
         <div class="soc"><a href="https://x.com/theaidigroup" target="_blank" rel="noopener" aria-label="Aidi on X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/theaidigroup" target="_blank" rel="noopener" aria-label="Aidi on LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5M3 9.5h4v11H3zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5v4.9h-4z" fill="currentColor"/></svg></a><a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener" aria-label="Book a call"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div></div>
       <div class="lg"><label><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><select aria-label="Country"><option>United States</option><option>Nigeria</option><option>Others</option></select></label>
         <a href="https://app.joinaidi.com/legal/terms">Terms of Service</a><a href="https://app.joinaidi.com/legal/privacy">Privacy Policy</a><a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">Contact support</a></div>

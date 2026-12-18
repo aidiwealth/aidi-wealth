@@ -7,7 +7,8 @@ export default defineNuxtConfig({
   compatibilityDate: '2024-11-01',
   devtools: { enabled: true },
 
-  // joinaidi.com/business is static files in public/business; the prerender crawler must not treat its links as Nuxt pages.
+  // joinaidi.com/business is forwarding pages in public/business (Aidi Business is on business.joinaidi.com); the
+  // prerender crawler must not treat them as Nuxt pages.
   nitro: { prerender: { ignore: ['/business'] } },
 
   // Global CSS — same brand tokens & sections from the source HTML
