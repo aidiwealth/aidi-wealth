@@ -30,7 +30,7 @@
         Let's begin
       </a>
     </div>
-    <p class="hero-disclosure">Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group (Aidi Ventures LLC). Services are provided by Aidi Wealth LLC in the United States and Aidi Technology Limited in Nigeria; disclosures are shared with clients in their jurisdiction. <a href="https://business.joinaidi.com/" target="_blank" rel="noopener">Aidi Business</a>, software for companies, is provided by the same two companies and is not a bank or investment adviser.</p>
+    <p class="hero-disclosure">Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group. Services are provided by Aidi Wealth LLC in the United States and Aidi Technology Limited in Nigeria; disclosures are shared with clients in their jurisdiction. <a href="https://business.joinaidi.com/" target="_blank" rel="noopener">Aidi Business</a>, software for companies, is provided by the same two companies and is not a bank or investment adviser.</p>
   </div>
 
   <div class="hero-visual">
