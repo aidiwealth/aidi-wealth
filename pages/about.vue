@@ -74,9 +74,9 @@
       <div class="lg"><label><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><select aria-label="Country"><option>United States</option><option>Nigeria</option><option>Others</option></select></label>
         <a href="https://app.joinaidi.com/legal/terms">Terms of Service</a><a href="https://app.joinaidi.com/legal/privacy">Privacy Policy</a><a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">Contact support</a></div>
       <div class="sm">
-        <p>© {{ new Date().getFullYear() }} The Aidi Group. All rights reserved.</p>
-        <p>Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group; disclosures are shared with clients in their jurisdiction. Nothing on this site is personal investment, tax or legal advice.</p>
-        <p>Aidi Business is software for companies. It is not a bank or investment adviser and does not offer, sell or solicit securities.</p>
+        <p>© {{ new Date().getFullYear() }} Aidi. All rights reserved. Aidi is a brand of The Aidi Group (Aidi Ventures LLC). Services are provided by Aidi Wealth LLC in the United States and Aidi Technology Limited in Nigeria.</p>
+        <p>Investing involves risk, including loss of principal. Disclosures are shared with clients in their jurisdiction. Nothing on this site is personal investment, tax or legal advice.</p>
+        <p>Aidi Business is software for companies, provided by the same two companies. It is not a bank or investment adviser and does not offer, sell or solicit securities.</p>
         <p>Third-party names and trademarks belong to their owners and are used for identification only.</p>
         <p>For any questions, <a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">book a call</a> or write to Aidi at 6472 Camden Ave, Suite 204, San Jose, CA 95120, US.</p>
       </div>
