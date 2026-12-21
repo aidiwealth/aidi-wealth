@@ -48,11 +48,11 @@
           </a>
           <a class="bt b4" href="https://app.joinaidi.com/aidi">
             <span class="k">Accounts elsewhere</span><h3>Banks and brokerages in one view.</h3>
-            <div class="ln"><span v-for="a in linked" :key="a"><i />{{ a }}</span></div>
+            <div class="ln"><span v-for="a in linked" :key="a.name"><img :src="a.logo" :alt="a.name" loading="lazy"></span></div>
           </a>
           <a class="bt b5 bz" href="https://business.joinaidi.com/" target="_blank" rel="noopener">
             <span class="k">Aidi Business ↗</span><h3>An AI operating system for companies.</h3>
-            <svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path class="ar" d="M0 64 C30 62 50 55 80 56 S130 46 160 44 S210 32 240 26 S280 16 300 10 L300 80 L0 80Z" /><path class="lnp" d="M0 64 C30 62 50 55 80 56 S130 46 160 44 S210 32 240 26 S280 16 300 10" /></svg>
+            <svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path class="ar" d="M0 79 C30 74 50 64 80 60 S130 48 160 44 S210 32 240 26 S280 16 300 10 L300 80 L0 80Z" /><path class="lnp" d="M0 79 C30 74 50 64 80 60 S130 48 160 44 S210 32 240 26 S280 16 300 10" /></svg>
             <span class="st">MRR <b>$84.2k</b> · Runway <b>21 mo</b></span>
           </a>
         </div>
@@ -88,7 +88,13 @@
 <script setup lang="ts">
 useHead({ title: 'About Aidi', link: [{ rel: 'canonical', href: 'https://joinaidi.com/about' }] })
 const rows: [string, string, string, string][] = [['VOO', 'S&P 500 ETF', '+1.2%', '#1c547d'], ['AAPL', 'Apple', '+0.8%', '#4f86b4'], ['BTC', 'Bitcoin', '−0.6%', '#a1bdd4']]
-const linked = ['Chase', 'Charles Schwab', 'Robinhood', 'Coinbase']
+// Real logos only (stored in R2).
+const linked = [
+  { name: 'Chase', logo: 'https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/Chase-logo.png' },
+  { name: 'Charles Schwab', logo: 'https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/Charles-Schwab-logo.png' },
+  { name: 'Robinhood', logo: 'https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/robinhood.webp' },
+  { name: 'Coinbase', logo: 'https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/Coinbase.svg.webp' }
+]
 </script>
 
 <style scoped>
@@ -136,7 +142,7 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .cl { list-style: none; margin: auto 0 0; padding: 0; display: grid; gap: 7px; } .cl li { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #e7e7e4; padding: 9px 12px; font-size: .86rem; }
 .cl li::before { content: "✓"; width: 18px; height: 18px; border-radius: 50% !important; background: #2e7d4f; color: #fff; font-size: 10px; display: grid; place-items: center; } .cl li.nx::before { content: ""; background: #fff; border: 2px solid #c98a1a; animation: abbl 1.6s infinite; }
 @keyframes abbl { 50% { opacity: .35; } }
-.ln { margin-top: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; } .ln span { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #e7e7e4; padding: 9px 12px; font-size: .84rem; } .ln i { width: 7px; height: 7px; border-radius: 50% !important; background: #2e7d4f; box-shadow: 0 0 0 3px rgba(46,125,79,.15); }
+.ln { margin-top: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; } .ln span { display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid #e7e7e4; padding: 12px 14px; height: 52px; box-sizing: border-box; } .ln img { max-height: 24px; max-width: 100%; object-fit: contain; display: block; } .ln i { width: 7px; height: 7px; border-radius: 50% !important; background: #2e7d4f; box-shadow: 0 0 0 3px rgba(46,125,79,.15); }
 .bz { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 30px; background: #eef4f9; border-color: #dce7f1; }
 .bz svg { grid-column: 2; grid-row: 1 / span 3; width: 100%; height: 100%; } .bz .ar { fill: rgba(28,84,125,.14); } .bz .lnp { fill: none; stroke: #1c547d; stroke-width: 2.2; stroke-dasharray: 420; stroke-dashoffset: 420; animation: abdraw 2.4s .3s ease forwards; }
 @keyframes abdraw { to { stroke-dashoffset: 0; } }
