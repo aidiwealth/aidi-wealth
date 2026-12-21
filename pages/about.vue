@@ -18,15 +18,11 @@
         </div>
       </section>
 
-      <!-- 2. The story, short. -->
-      <section class="ab-w ab-story">
-        <div>
-          <span class="ab-ey">Why we built it</span>
-          <h2>Family-office investing was out of reach. <em>So was a proper back office.</em></h2>
-        </div>
-        <div>
-          <p>We built Aidi so a professional in Lagos or San Jose can trade US stocks, hold dollars and stablecoins and follow a real plan, and a founder anywhere can keep the numbers, the raise and the paperwork current with AI.</p>
-        </div>
+      <!-- 2. Why, in three lightweight points under the film. -->
+      <section class="ab-w ab-why" aria-label="Why we built Aidi">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M3.5 12h17M12 3.5c2.4 2.4 3.5 5.3 3.5 8.5s-1.1 6.1-3.5 8.5c-2.4-2.4-3.5-5.3-3.5-8.5s1.1-6.1 3.5-8.5Z" /></svg><b>Lagos to San Jose</b><span>One account, both sides.</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 19 6.5v5c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9v-5l7-3Z" /><path d="m9 12 2 2 4-4" /></svg><b>Family-office tools</b><span>Without the minimums.</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2" /><circle cx="12" cy="12" r="2.5" /></svg><b>A back office with AI</b><span>Numbers, raise and paperwork, current.</span></div>
       </section>
 
       <!-- 3. What Aidi does: a bento with small live graphics. -->
@@ -128,10 +124,12 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .ab-fc span { font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: #6b6b6b; }
 .ab-fc b { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.55rem; color: var(--ink); }
 .ab-fc em { font-style: normal; font-size: .76rem; color: #6b6b6b; } .ab-fc em.up { color: #2e7d4f; font-weight: 600; }
-.ab-story { display: grid; grid-template-columns: 1.1fr .9fr; gap: 72px; align-items: end; padding-top: 130px; }
-.ab-story h2 { font-size: clamp(2.4rem, 4.4vw, 3.8rem); line-height: 1.08; font-weight: 400; }
-.ab-story p { font-size: 1.1rem; line-height: 1.8; color: #1f1f1f; margin: 0; }
-.ab-sec { padding-top: 120px; }
+.ab-why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 110px; }
+.ab-why > div { border-top: 1px solid #e7e7e4; border-bottom: 1px solid #e7e7e4; display: grid; grid-template-columns: 26px 1fr; column-gap: 14px; row-gap: 2px; align-items: center; padding: 26px 28px; }
+.ab-why > div + div { border-left: 1px solid #e7e7e4; } .ab-why > div:first-child { padding-left: 0; }
+.ab-why svg { grid-row: span 2; width: 24px; height: 24px; fill: none; stroke: #1c547d; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.ab-why b { font-weight: 500; font-size: .98rem; color: var(--ink); } .ab-why span { font-size: .86rem; color: var(--ink-soft); }
+.ab-sec { padding-top: 100px; }
 .ab-h2 { font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: 1.1; font-weight: 400; margin: -4px 0 40px; }
 .ab-bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 320px 320px 230px; gap: 14px; }
 .bt { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 26px; background: #f5f5f3; border: 1px solid #e7e7e4; text-decoration: none; color: var(--ink); overflow: hidden; transition: transform .3s, box-shadow .3s; }
@@ -176,5 +174,5 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .ab-ft .lg a { color: #3b414b; text-decoration: none; } .ab-ft .lg a:hover { text-decoration: underline; }
 .ab-ft .sm { display: flex; flex-direction: column; gap: 16px; } .ab-ft .sm p { margin: 0; max-width: 1120px; font-size: 13.5px; line-height: 1.65; color: #6b7280; } .ab-ft .sm a { color: var(--blue); }
 @media (prefers-reduced-motion: reduce) { .ab * { animation: none !important; } .bz .lnp { stroke-dashoffset: 0; } .sw .k1 { opacity: 1; } }
-@media (max-width: 960px) { .ab-hero { padding-top: 120px; } .ab-film { aspect-ratio: 4 / 3; } .ab-fc { display: none; } .ab-story, .ab-bento { grid-template-rows: none; } .ab-bento { grid-template-columns: 1fr; } .b1, .b4, .b5 { grid-column: auto; } .ln { grid-template-columns: 1fr 1fr; } .bt { min-height: 260px; } .bz { display: flex; } .ab-story { gap: 30px; } .ab-ft .fr { flex-wrap: wrap; gap: 16px; } }
+@media (max-width: 960px) { .ab-hero { padding-top: 120px; } .ab-film { aspect-ratio: 4 / 3; } .ab-fc { display: none; } .ab-bento { grid-template-rows: none; } .ab-bento { grid-template-columns: 1fr; } .b1, .b4, .b5 { grid-column: auto; } .ln { grid-template-columns: 1fr 1fr; } .bt { min-height: 260px; } .bz { display: flex; } .ab-why { grid-template-columns: 1fr; margin-top: 70px; } .ab-why > div, .ab-why > div:first-child { padding: 18px 0; } .ab-why > div + div { border-left: 0; border-top: 0; } .ab-ft .fr { flex-wrap: wrap; gap: 16px; } }
 </style>
