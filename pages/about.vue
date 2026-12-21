@@ -48,7 +48,13 @@
           </a>
           <a class="bt b4" href="https://app.joinaidi.com/aidi">
             <span class="k">Accounts elsewhere</span><h3>Banks and brokerages in one view.</h3>
-            <div class="ln"><span v-for="a in linked" :key="a.name"><img :src="a.logo" :alt="a.name" loading="lazy"></span></div>
+            <div class="ln">
+              <div v-for="a in linked" :key="a.name" class="lt">
+                <span class="lo"><img v-if="logo(a.domain) && !bad[a.name]" :src="logo(a.domain)!" :alt="a.name + ' logo'" loading="lazy" @error="bad[a.name] = true"></span>
+                <span class="lx"><b>{{ a.name }}</b><em>{{ a.kind }}</em></span>
+                <span class="lv"><b>{{ a.value }}</b><em>Synced</em></span>
+              </div>
+            </div>
           </a>
           <a class="bt b5 bz" href="https://business.joinaidi.com/" target="_blank" rel="noopener">
             <span class="k">Aidi Business ↗</span><h3>An AI operating system for companies.</h3>
@@ -89,12 +95,17 @@
 useHead({ title: 'About Aidi', link: [{ rel: 'canonical', href: 'https://joinaidi.com/about' }] })
 const rows: [string, string, string, string][] = [['VOO', 'S&P 500 ETF', '+1.2%', '#1c547d'], ['AAPL', 'Apple', '+0.8%', '#4f86b4'], ['BTC', 'Bitcoin', '−0.6%', '#a1bdd4']]
 // Real logos only (stored in R2).
+// Real logos only, from Brandfetch (NUXT_PUBLIC_BRANDFETCH_CLIENT_ID at build): square icons, so all four match. With no
+// client ID, or no logo, the square stays empty and the name carries the card.
 const linked = [
-  { name: 'Chase', logo: 'https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/Chase-logo.png' },
-  { name: 'Charles Schwab', logo: 'https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/Charles-Schwab-logo.png' },
-  { name: 'Robinhood', logo: 'https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/robinhood.webp' },
-  { name: 'Coinbase', logo: 'https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/Coinbase.svg.webp' }
+  { name: 'Chase', domain: 'chase.com', kind: 'Checking', value: '$24,180' },
+  { name: 'Charles Schwab', domain: 'schwab.com', kind: 'Retirement', value: '$186,420' },
+  { name: 'Robinhood', domain: 'robinhood.com', kind: 'Brokerage', value: '$52,310' },
+  { name: 'Coinbase', domain: 'coinbase.com', kind: 'Crypto', value: '$8,940' }
 ]
+const bfId = String((useRuntimeConfig().public as Record<string, unknown>).brandfetchClientId ?? '')
+const logo = (d: string) => (bfId ? `https://cdn.brandfetch.io/domain/${d}/w/80/h/80/fallback/404?c=${bfId}` : null)
+const bad = reactive<Record<string, boolean>>({})
 </script>
 
 <style scoped>
@@ -142,7 +153,12 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .cl { list-style: none; margin: auto 0 0; padding: 0; display: grid; gap: 7px; } .cl li { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #e7e7e4; padding: 9px 12px; font-size: .86rem; }
 .cl li::before { content: "✓"; width: 18px; height: 18px; border-radius: 50% !important; background: #2e7d4f; color: #fff; font-size: 10px; display: grid; place-items: center; } .cl li.nx::before { content: ""; background: #fff; border: 2px solid #c98a1a; animation: abbl 1.6s infinite; }
 @keyframes abbl { 50% { opacity: .35; } }
-.ln { margin-top: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; } .ln span { display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid #e7e7e4; padding: 12px 14px; height: 52px; box-sizing: border-box; } .ln img { max-height: 24px; max-width: 100%; object-fit: contain; display: block; } .ln i { width: 7px; height: 7px; border-radius: 50% !important; background: #2e7d4f; box-shadow: 0 0 0 3px rgba(46,125,79,.15); }
+.ln { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.lt { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; background: #fff; border: 1px solid #e7e7e4; padding: 12px 14px; }
+.lo { width: 40px; height: 40px; border: 1px solid #eeeeeb; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fff; } .lo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lx, .lv { display: flex; flex-direction: column; gap: 2px; min-width: 0; } .lx b { font-weight: 500; font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .lx em, .lv em { font-style: normal; font-size: .74rem; color: #6b6b66; }
+@media (max-width: 600px) { .ln { grid-template-columns: 1fr !important; } }
+.lv { text-align: right; } .lv b { font-weight: 500; font-size: .9rem; font-variant-numeric: tabular-nums; } .lv em { color: #2f6b45; }
 .bz { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 30px; background: #eef4f9; border-color: #dce7f1; }
 .bz svg { grid-column: 2; grid-row: 1 / span 3; width: 100%; height: 100%; } .bz .ar { fill: rgba(28,84,125,.14); } .bz .lnp { fill: none; stroke: #1c547d; stroke-width: 2.2; stroke-dasharray: 420; stroke-dashoffset: 420; animation: abdraw 2.4s .3s ease forwards; }
 @keyframes abdraw { to { stroke-dashoffset: 0; } }
@@ -160,5 +176,5 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .ab-ft .lg a { color: #3b414b; text-decoration: none; } .ab-ft .lg a:hover { text-decoration: underline; }
 .ab-ft .sm { display: flex; flex-direction: column; gap: 16px; } .ab-ft .sm p { margin: 0; max-width: 1120px; font-size: 13.5px; line-height: 1.65; color: #6b7280; } .ab-ft .sm a { color: var(--blue); }
 @media (prefers-reduced-motion: reduce) { .ab * { animation: none !important; } .bz .lnp { stroke-dashoffset: 0; } .sw .k1 { opacity: 1; } }
-@media (max-width: 960px) { .ab-hero { padding-top: 120px; } .ab-film { aspect-ratio: 4 / 3; } .ab-fc { display: none; } .ab-story, .ab-bento, .ab-bento { grid-template-rows: none; } .b1, .b4, .b5 { grid-column: auto; } .ln { grid-template-columns: 1fr 1fr; } .bt { min-height: 260px; } .bz { display: flex; } .ab-story { gap: 30px; } .ab-ft .fr { flex-wrap: wrap; gap: 16px; } }
+@media (max-width: 960px) { .ab-hero { padding-top: 120px; } .ab-film { aspect-ratio: 4 / 3; } .ab-fc { display: none; } .ab-story, .ab-bento { grid-template-rows: none; } .ab-bento { grid-template-columns: 1fr; } .b1, .b4, .b5 { grid-column: auto; } .ln { grid-template-columns: 1fr 1fr; } .bt { min-height: 260px; } .bz { display: flex; } .ab-story { gap: 30px; } .ab-ft .fr { flex-wrap: wrap; gap: 16px; } }
 </style>
