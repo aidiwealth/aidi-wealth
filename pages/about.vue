@@ -80,7 +80,7 @@
         <p>Aidi is a financial technology and wealth company, not a bank. Deposits, transfers, cards and stablecoin services, where offered, are provided by licensed partners. Cash and stablecoin balances are not bank deposits and are not FDIC or NDIC insured. Any yield is variable and not guaranteed, and rates shown are examples. <a href="https://app.joinaidi.com/legal/disclosures">Full disclosures</a>.</p>
         <p>Investing involves risk, including loss of principal. Disclosures are shared with clients in their jurisdiction. Nothing on this site is personal investment, tax or legal advice.</p>
         <p>Aidi Business is software for companies, provided by the same two companies. It is not a bank or investment adviser and does not offer, sell or solicit securities.</p>
-        <p>Third-party names and trademarks belong to their owners and are used for identification only.</p>
+        <p>Third-party names, logos and trademarks belong to their owners. They are shown for illustration only and do not indicate a partnership with, or endorsement by, those companies.</p>
         <p>For any questions, <a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">book a call</a> or write to Aidi at 6472 Camden Ave, Suite 204, San Jose, CA 95120, US.</p>
       </div>
     </div></footer>

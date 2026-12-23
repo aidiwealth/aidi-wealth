@@ -9,8 +9,8 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
 
   // joinaidi.com/business is forwarding pages in public/business (Aidi Business is on business.joinaidi.com); the
-  // prerender crawler must not treat them as Nuxt pages.
-  nitro: { prerender: { ignore: ['/business'] } },
+  // prerender crawler must not treat them as Nuxt pages (the same for /advisors/, a static page in public/advisors).
+  nitro: { prerender: { ignore: ['/business', '/advisors'] } },
 
   // Global CSS — same brand tokens & sections from the source HTML
   css: ['~/assets/css/main.css', '~/assets/css/aidi-group.css'],
