@@ -25,38 +25,18 @@
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2" /><circle cx="12" cy="12" r="2.5" /></svg><b>A back office with AI</b><span>Numbers, raise and paperwork, current.</span></div>
       </section>
 
-      <!-- 3. What Aidi does: a bento with small live graphics. -->
-      <section class="ab-w ab-sec">
+      <!-- 3. What Aidi does: the same blocks as joinaidi.com/advisors and the business homepage. -->
+      <section class="ab-w ab-sec abx">
         <span class="ab-ey">What we build</span>
         <h2 class="ab-h2">Everything in <em>one place.</em></h2>
-        <div class="ab-bento">
-          <a class="bt b1" href="https://app.joinaidi.com/aidi">
-            <span class="k">Trading</span><h3>US stocks, ETFs and digital assets.</h3>
-            <div class="pf"><div v-for="r in rows" :key="r[0]" class="r"><i :style="{ background: r[3] }" /><b>{{ r[0] }}</b><span>{{ r[1] }}</span><em :class="{ dn: r[2].startsWith('−') }">{{ r[2] }}</em></div></div>
-          </a>
-          <a class="bt b2 dk" href="https://app.joinaidi.com/aidi">
-            <span class="k">Aidi Money</span><h3>Dollars, stablecoins and naira.</h3>
-            <div class="sw"><span class="c u">$<small>USD</small></span><span class="ar"><i class="r">→</i><i class="l">←</i></span><span class="cy"><span class="c k1">◎<small>USDC</small></span><span class="c k2">₮<small>USDT</small></span><span class="c k3">₦<small>NGN</small></span></span></div>
-          </a>
-          <a class="bt b3" href="https://app.joinaidi.com/aidi">
-            <span class="k">Your plan</span><h3>Built with AI, checked by an adviser.</h3>
-            <ul class="cl"><li class="ok">Emergency fund</li><li class="ok">Retirement on track</li><li class="nx">Children's education</li></ul>
-          </a>
-          <a class="bt b4" href="https://app.joinaidi.com/aidi">
-            <span class="k">Accounts elsewhere</span><h3>Banks and brokerages in one view.</h3>
-            <div class="ln">
-              <div v-for="a in linked" :key="a.name" class="lt">
-                <span class="lo"><img v-if="logo(a.domain) && !bad[a.name]" :src="logo(a.domain)!" :alt="a.name + ' logo'" loading="lazy" @error="bad[a.name] = true"></span>
-                <span class="lx"><b>{{ a.name }}</b><em>{{ a.kind }}</em></span>
-                <span class="lv"><b>{{ a.value }}</b><em>Synced</em></span>
-              </div>
-            </div>
-          </a>
-          <a class="bt b5 bz" href="https://business.joinaidi.com/" target="_blank" rel="noopener">
-            <span class="k">Aidi Business ↗</span><h3>An AI operating system for companies.</h3>
-            <svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path class="ar" d="M0 79 C30 74 50 64 80 60 S130 48 160 44 S210 32 240 26 S280 16 300 10 L300 80 L0 80Z" /><path class="lnp" d="M0 79 C30 74 50 64 80 60 S130 48 160 44 S210 32 240 26 S280 16 300 10" /></svg>
-            <span class="st">MRR <b>$84.2k</b> · Runway <b>21 mo</b></span>
-          </a>
+        <div class="nh-bento">
+          <a class="b b1 ab-b1" href="https://app.joinaidi.com/aidi"><span class="k">Trading</span><h3>US stocks, ETFs and digital assets.</h3><div class="adv-chart"><svg viewBox="0 0 520 190" preserveAspectRatio="none" class="adv-cs"><line x1="0" x2="520" y1="63" y2="63" stroke="#e7ebf0" vector-effect="non-scaling-stroke" /><line x1="0" x2="520" y1="126" y2="126" stroke="#e7ebf0" vector-effect="non-scaling-stroke" /><defs><linearGradient id="abg2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1c547d" stop-opacity=".2" /><stop offset="1" stop-color="#1c547d" stop-opacity="0" /></linearGradient></defs><polygon points="0,150.0 20,135.7 40,128.8 60,128.5 80,126.9 100,119.8 120,111.5 140,110.0 160,116.3 180,123.1 200,123.0 220,116.6 240,111.6 260,112.2 280,114.0 300,108.9 320,95.6 340,81.3 360,73.6 380,71.7 400,68.3 420,59.0 440,48.5 460,44.8 480,49.6 500,55.9 520,56.0 520,190 0,190" fill="url(#abg2)" /><polyline points="0,150.0 20,135.7 40,128.8 60,128.5 80,126.9 100,119.8 120,111.5 140,110.0 160,116.3 180,123.1 200,123.0 220,116.6 240,111.6 260,112.2 280,114.0 300,108.9 320,95.6 340,81.3 360,73.6 380,71.7 400,68.3 420,59.0 440,48.5 460,44.8 480,49.6 500,55.9 520,56.0" fill="none" stroke="#0c1a2e" stroke-width="2.4" vector-effect="non-scaling-stroke" /></svg></div><span class="st">Portfolio <b>$248,910</b> <em>▲ 12.4% this year</em></span></a>
+          <a class="b b2" href="https://app.joinaidi.com/aidi"><span class="k">Your plan</span><h3>Built with AI, checked by an advisor.</h3><ul class="g-cal"><li class="ok">Emergency fund</li><li class="ok">Retirement on track</li><li class="nx">Children's education <em>Next</em></li></ul></a>
+          <a class="b b3" href="/advisors/"><span class="k">Advisors</span><h3>A licensed advisor, if you want one.</h3><p class="adv-p">An independent advisor sees your whole picture. Nothing trades without your approval.</p><div class="g-chips"><span>Retirement</span><span>Income</span><span>Family abroad</span></div></a>
+          <a class="b b4" href="https://business.joinaidi.com/" target="_blank" rel="noopener"><span class="k">Aidi Business ↗</span><h3>An AI operating system for companies.</h3><div class="g-mail"><div class="m"><b>Board pack for Q4 is ready</b><span>Statements, runway and investor update</span></div><span class="op">MRR <b>$84.2k</b> · Runway <b>21 mo</b></span></div></a>
+          <a class="b b5" href="https://app.joinaidi.com/aidi"><span class="k">Aidi Money</span><h3>Dollars, stablecoins and naira.</h3><div class="g-swap"><span class="c u">$<small>USD</small></span><span class="ar"><i class="r">→</i><i class="l">←</i></span><span class="cy"><span class="c k1 lg"><img src="https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/usdc.png" alt="USDC"></span><span class="c k2 lg"><img src="https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/usdt.png" alt="USDT"></span><span class="c k3">₦<small>NGN</small></span></span></div><span class="st">Pay anyone, anywhere</span></a>
+          <a class="b b6" href="https://app.joinaidi.com/aidi"><span class="k">Accounts elsewhere</span><h3>Banks and brokerages in one view.</h3><span class="st"><span>Linked<b>4</b></span><span>Synced<b>Daily</b></span><span>Net worth<b>$271,850</b></span></span>
+            <ul class="ab-bk"><li v-for="a in linked" :key="a.name"><span class="lo"><img v-if="logo(a.domain) && !bad[a.name]" :src="logo(a.domain)!" :alt="a.name + ' logo'" loading="lazy" @error="bad[a.name] = true"></span><span class="lx"><b>{{ a.name }}</b><em>{{ a.kind }}</em></span><span class="lv">{{ a.value }}</span></li></ul></a>
         </div>
       </section>
 
@@ -89,7 +69,6 @@
 
 <script setup lang="ts">
 useHead({ title: 'About Aidi', link: [{ rel: 'canonical', href: 'https://joinaidi.com/about' }] })
-const rows: [string, string, string, string][] = [['VOO', 'S&P 500 ETF', '+1.2%', '#1c547d'], ['AAPL', 'Apple', '+0.8%', '#4f86b4'], ['BTC', 'Bitcoin', '−0.6%', '#a1bdd4']]
 // Real logos only (stored in R2).
 // Real logos only, from Brandfetch (NUXT_PUBLIC_BRANDFETCH_CLIENT_ID at build): square icons, so all four match. With no
 // client ID, or no logo, the square stays empty and the name carries the card.
@@ -131,36 +110,6 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .ab-why b { font-weight: 500; font-size: .98rem; color: var(--ink); } .ab-why span { font-size: .86rem; color: var(--ink-soft); }
 .ab-sec { padding-top: 100px; }
 .ab-h2 { font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: 1.1; font-weight: 400; margin: -4px 0 40px; }
-.ab-bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 320px 320px 230px; gap: 14px; }
-.bt { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 26px; background: #f5f5f3; border: 1px solid #e7e7e4; text-decoration: none; color: var(--ink); overflow: hidden; transition: transform .3s, box-shadow .3s; }
-.bt:hover { transform: translateY(-4px); box-shadow: 0 30px 50px -36px rgba(12,26,46,.5); }
-.bt .k { font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-muted); }
-.bt h3 { font-size: 1.75rem; line-height: 1.15; font-weight: 400; max-width: 360px; }
-.b1 { grid-column: span 2; } .b4 { grid-column: span 2; } .b5 { grid-column: span 3; }
-.dk { background: var(--ink); border-color: var(--ink); color: #fff; } .dk .k { color: #a1bdd4; }
-.pf { margin-top: auto; display: grid; gap: 6px; } .pf .r { display: grid; grid-template-columns: 10px 56px 1fr auto; align-items: center; gap: 12px; padding: 10px 14px; background: #fff; border: 1px solid #e7e7e4; font-size: .86rem; animation: abin .6s ease both; }
-.pf .r:nth-child(2) { animation-delay: .12s; } .pf .r:nth-child(3) { animation-delay: .24s; } @keyframes abin { from { opacity: 0; transform: translateY(8px); } }
-.pf .r i { width: 10px; height: 10px; border-radius: 50% !important; } .pf .r span { color: #6b6b6b; } .pf .r em { font-style: normal; font-weight: 600; color: #2e7d4f; } .pf .r em.dn { color: #b4442f; }
-.sw { margin: auto 0 6px; display: flex; align-items: center; gap: 14px; }
-.sw .c { width: 62px; height: 62px; border-radius: 50% !important; display: grid; place-items: center; align-content: center; font-size: 24px; font-weight: 700; line-height: 1; } .sw .c small { font-size: 9px; letter-spacing: .08em; margin-top: 3px; opacity: .8; }
-.sw .u { background: #fff; color: var(--ink); } .sw .cy { position: relative; width: 62px; height: 62px; } .sw .cy .c { position: absolute; inset: 0; color: #fff; opacity: 0; animation: abcoin 7.5s ease-in-out infinite; }
-.sw .k1 { background: #2775ca; } .sw .k2 { background: #26a17b; animation-delay: 2.5s !important; } .sw .k3 { background: #0f7a4d; animation-delay: 5s !important; }
-@keyframes abcoin { 0% { opacity: 0; transform: rotateY(90deg) scale(.9); } 6%, 30% { opacity: 1; transform: none; } 36%, 100% { opacity: 0; transform: rotateY(-90deg) scale(.9); } }
-.sw .ar { position: relative; width: 40px; height: 30px; color: #a1bdd4; font-size: 20px; } .sw .ar i { position: absolute; left: 0; right: 0; text-align: center; font-style: normal; opacity: 0; } .sw .ar .r { top: -2px; animation: abr 2.4s ease-in-out infinite; } .sw .ar .l { bottom: -2px; animation: abl 2.4s ease-in-out infinite 1.2s; }
-@keyframes abr { 0% { opacity: 0; transform: translateX(-12px); } 30%, 60% { opacity: 1; } 100% { opacity: 0; transform: translateX(12px); } } @keyframes abl { 0% { opacity: 0; transform: translateX(12px); } 30%, 60% { opacity: 1; } 100% { opacity: 0; transform: translateX(-12px); } }
-.cl { list-style: none; margin: auto 0 0; padding: 0; display: grid; gap: 7px; } .cl li { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #e7e7e4; padding: 9px 12px; font-size: .86rem; }
-.cl li::before { content: "✓"; width: 18px; height: 18px; border-radius: 50% !important; background: #2e7d4f; color: #fff; font-size: 10px; display: grid; place-items: center; } .cl li.nx::before { content: ""; background: #fff; border: 2px solid #c98a1a; animation: abbl 1.6s infinite; }
-@keyframes abbl { 50% { opacity: .35; } }
-.ln { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.lt { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; background: #fff; border: 1px solid #e7e7e4; padding: 12px 14px; }
-.lo { width: 40px; height: 40px; border: 1px solid #eeeeeb; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fff; } .lo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.lx, .lv { display: flex; flex-direction: column; gap: 2px; min-width: 0; } .lx b { font-weight: 500; font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .lx em, .lv em { font-style: normal; font-size: .74rem; color: #6b6b66; }
-@media (max-width: 600px) { .ln { grid-template-columns: 1fr !important; } }
-.lv { text-align: right; } .lv b { font-weight: 500; font-size: .9rem; font-variant-numeric: tabular-nums; } .lv em { color: #2f6b45; }
-.bz { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 30px; background: #eef4f9; border-color: #dce7f1; }
-.bz svg { grid-column: 2; grid-row: 1 / span 3; width: 100%; height: 100%; } .bz .ar { fill: rgba(28,84,125,.14); } .bz .lnp { fill: none; stroke: #1c547d; stroke-width: 2.2; stroke-dasharray: 420; stroke-dashoffset: 420; animation: abdraw 2.4s .3s ease forwards; }
-@keyframes abdraw { to { stroke-dashoffset: 0; } }
-.bz .st { align-self: end; font-size: .86rem; color: var(--ink-soft); } .bz .st b { color: var(--ink); }
 .ab-close { padding: 110px var(--gutter) 30px; text-align: center; }
 .ab-close h2 { font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: 1.1; font-weight: 400; }
 .ab-close .acts { display: flex; gap: 10px; justify-content: center; margin-top: 34px; flex-wrap: wrap; }
@@ -173,6 +122,71 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .ab-ft .lg { display: flex; align-items: center; gap: 18px 40px; flex-wrap: wrap; padding: 56px 0; font-size: 15px; } .ab-ft .lg label { display: flex; align-items: center; gap: 8px; color: var(--ink); } .ab-ft .lg select { font: inherit; border: 0; background: none; color: var(--ink); padding-right: 6px; cursor: pointer; }
 .ab-ft .lg a { color: #3b414b; text-decoration: none; } .ab-ft .lg a:hover { text-decoration: underline; }
 .ab-ft .sm { display: flex; flex-direction: column; gap: 16px; } .ab-ft .sm p { margin: 0; max-width: 1120px; font-size: 13.5px; line-height: 1.65; color: #6b7280; } .ab-ft .sm a { color: var(--blue); }
-@media (prefers-reduced-motion: reduce) { .ab * { animation: none !important; } .bz .lnp { stroke-dashoffset: 0; } .sw .k1 { opacity: 1; } }
-@media (max-width: 960px) { .ab-hero { padding-top: 120px; } .ab-film { aspect-ratio: 4 / 3; } .ab-fc { display: none; } .ab-bento { grid-template-rows: none; } .ab-bento { grid-template-columns: 1fr; } .b1, .b4, .b5 { grid-column: auto; } .ln { grid-template-columns: 1fr 1fr; } .bt { min-height: 260px; } .bz { display: flex; } .ab-why { grid-template-columns: 1fr; margin-top: 70px; } .ab-why > div, .ab-why > div:first-child { padding: 18px 0; } .ab-why > div + div { border-left: 0; border-top: 0; } .ab-ft .fr { flex-wrap: wrap; gap: 16px; } }
+@media (prefers-reduced-motion: reduce) { .ab * { animation: none !important; } .abx .g-swap .k1 { opacity: 1; transform: none; } }
+@media (max-width: 960px) { .ab-hero { padding-top: 120px; } .ab-film { aspect-ratio: 4 / 3; } .ab-fc { display: none; } .ab-why { grid-template-columns: 1fr; margin-top: 70px; } .ab-why > div, .ab-why > div:first-child { padding: 18px 0; } .ab-why > div + div { border-left: 0; border-top: 0; } .ab-ft .fr { flex-wrap: wrap; gap: 16px; } }
+.abx .k { display: block; font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--g); font-weight: 600; }
+.abx .nh-bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 330px 300px 240px; gap: 16px; }
+.abx .b { position: relative; background: var(--m); border: 1px solid var(--r); padding: 26px; display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: inherit; overflow: hidden; transition: transform .3s, box-shadow .3s; }
+.abx .b:hover { transform: translateY(-4px); box-shadow: 0 30px 50px -36px rgba(12,26,46,.5); }
+.abx .b h3 { margin: 4px 0 0; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.75rem; line-height: 1.15; letter-spacing: -.01em; color: var(--n); font-weight: 400; }
+.abx .b1 { grid-column: span 2; }
+.abx .b6 { grid-column: span 3; display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 48px; }
+.abx .b6 .st { display: flex; gap: 22px; flex-wrap: wrap; align-items: baseline; }
+.abx .b6 .st span { display: flex; flex-direction: column; font-size: 12.5px; }
+.abx .b5 { background: var(--n); border-color: var(--n); }
+.abx .b5 h3, .abx .b5 .st { color: #fff; }
+.abx .b5 .k { color: var(--s); }
+.abx .st { margin-top: auto; font-size: 14px; color: var(--g); }
+.abx .st b { color: var(--n); font-size: 18px; }
+.abx .st em { font-style: normal; color: #2e7d4f; font-weight: 600; }
+.abx .b1 .st { position: absolute; top: 24px; right: 26px; margin: 0; text-align: right; display: flex; align-items: baseline; gap: 8px; }
+.abx .b1 .st b { font-size: 24px; }
+.abx .g-chips { display: flex; gap: 6px; margin-top: 12px; }
+.abx .g-chips span { font-size: 12px; border: 1px solid var(--r); background: #fff; padding: 4px 8px; color: var(--g); }
+.abx .g-cal { list-style: none; margin: auto 0 0; padding: 0; display: grid; gap: 8px; }
+.abx .g-cal li { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--r); padding: 9px 12px; font-size: 13.5px; color: var(--n); }
+.abx .g-cal li::before { content: "✓"; width: 18px; height: 18px; border-radius: 50% !important; background: #2e7d4f; color: #fff; font-size: 10px; display: grid; place-items: center; }
+.abx .g-cal li.nx::before { content: ""; background: #fff; border: 2px solid #c98a1a; animation: nhblink 1.6s infinite; }
+.abx .g-cal em { margin-left: auto; font-style: normal; color: #a5620f; font-weight: 600; }
+.abx .g-mail { margin-top: auto; }
+.abx .g-mail .m { background: #fff; border: 1px solid var(--r); padding: 12px 14px; display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: var(--g); }
+.abx .g-mail .m b { color: var(--n); font-size: 14px; }
+.abx .g-mail .op { display: block; margin-top: 10px; font-size: 13.5px; color: var(--g); }
+.abx .g-mail .op b { color: var(--n); font-size: 18px; }
+.abx .g-swap { margin: auto 0 10px; display: flex; align-items: center; gap: 14px; }
+.abx .g-swap .c { width: 64px; height: 64px; border-radius: 50% !important; display: grid; place-items: center; align-content: center; font-size: 26px; font-weight: 700; line-height: 1; }
+.abx .g-swap .c small { font-size: 9px; letter-spacing: .08em; font-weight: 600; margin-top: 3px; opacity: .8; }
+.abx .g-swap .u { background: #fff; color: var(--n); }
+.abx .g-swap .cy { position: relative; width: 64px; height: 64px; }
+.abx .g-swap .cy .c { position: absolute; inset: 0; color: #fff; opacity: 0; transform: rotateY(90deg) scale(.9); animation: nhcoin 7.5s ease-in-out infinite; }
+.abx .g-swap .k1 { background: #2775ca; }
+.abx .g-swap .k2 { background: #26a17b; animation-delay: 2.5s !important; }
+.abx .g-swap .k3 { background: #0f7a4d; animation-delay: 5s !important; }
+.abx .g-swap .ar { position: relative; width: 44px; height: 30px; color: var(--s); font-size: 20px; }
+.abx .g-swap .ar i { position: absolute; left: 0; right: 0; text-align: center; font-style: normal; opacity: 0; }
+.abx .g-swap .ar .r { top: -2px; animation: nhar 2.4s ease-in-out infinite; }
+.abx .g-swap .ar .l { bottom: -2px; animation: nhal 2.4s ease-in-out infinite 1.2s; }
+@media (max-width: 960px)  { .abx .nh-bento { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: auto; } .abx .b1, .abx .b6 { grid-column: auto; } .abx .b1 .k { order: -3; } .abx .b1 h3 { order: -2; } .abx .b1 .st { order: -1; position: static; justify-content: flex-start; text-align: left; flex-wrap: wrap; gap: 6px 8px; margin: 2px 0 18px; } .abx .b1 .st b { font-size: 22px; } .abx .b6 { display: flex; } .abx .b { min-height: 260px; } }
+.abx .adv-chart { margin-top: auto; height: 170px; }
+.abx .adv-p { margin: 8px 0 0; font-size: 14px; line-height: 1.6; color: var(--g); max-width: 300px; }
+@keyframes nhblink { 50% { opacity: .35; } }
+@keyframes nhcoin { 0% { opacity: 0; transform: rotateY(90deg) scale(.9); } 6%, 30% { opacity: 1; transform: none; } 36%, 100% { opacity: 0; transform: rotateY(-90deg) scale(.9); } }
+@keyframes nhar { 0% { opacity: 0; transform: translateX(-12px); } 30%, 60% { opacity: 1; } 100% { opacity: 0; transform: translateX(12px); } }
+@keyframes nhal { 0% { opacity: 0; transform: translateX(12px); } 30%, 60% { opacity: 1; } 100% { opacity: 0; transform: translateX(-12px); } }
+.abx .g-swap .c.lg { background: #fff; overflow: hidden; }
+.abx .g-swap .c.lg img { width: 100%; height: 100%; display: block; border-radius: 50% !important; }
+.abx .adv-cs { width: 100%; height: 100%; display: block; }
+.abx { --n: #0c1a2e; --b: #1c547d; --s: #a1bdd4; --m: #f4f6f9; --r: #e4e8ee; --g: #5b6675; }
+.abx a.b { text-decoration: none; color: inherit; }
+.abx .b h3 { font-family: "Cormorant Garamond", Georgia, serif; }
+.abx .ab-b1 h3 { max-width: 52%; }
+.abx .ab-bk { grid-column: 2; grid-row: 1 / span 3; align-self: center; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.abx .ab-bk li { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; background: #fff; border: 1px solid var(--r); padding: 11px 14px; }
+.abx .ab-bk .lo { width: 40px; height: 40px; border: 1px solid #eef1f4; background: #fff; display: grid; place-items: center; overflow: hidden; }
+.abx .ab-bk .lo img { width: 100%; height: 100%; object-fit: contain; }
+.abx .ab-bk .lx { display: flex; flex-direction: column; font-size: 13px; min-width: 0; }
+.abx .ab-bk .lx b { font-weight: 600; color: var(--n); }
+.abx .ab-bk .lx em { font-style: normal; color: var(--g); font-size: 12px; }
+.abx .ab-bk .lv { font-weight: 600; font-size: 13px; color: var(--n); font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) { .abx .ab-b1 h3 { max-width: none; } .abx .ab-bk { grid-column: auto; grid-row: auto; align-self: stretch; margin-top: 14px; grid-template-columns: 1fr; } }
 </style>
