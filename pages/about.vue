@@ -132,9 +132,14 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .abx .b:hover { transform: translateY(-4px); box-shadow: 0 30px 50px -36px rgba(12,26,46,.5); }
 .abx .b h3 { margin: 4px 0 0; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.75rem; line-height: 1.15; letter-spacing: -.01em; color: var(--n); font-weight: 400; }
 .abx .b1 { grid-column: span 2; }
-/* Without the trading block (compliance switch off), Aidi Money runs the full width. */
-.abx .nob1 .b5 { grid-column: span 3; }
+/* Without the trading block (compliance switch off): Aidi Money and Accounts elsewhere share one row, as two boxes. */
+.abx .nh-bento.nob1 { grid-template-rows: 330px minmax(330px, auto); }
+.abx .nob1 .b5 { grid-column: span 1; }
 .abx .b6 { grid-column: span 3; display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 48px; }
+.abx .nob1 .b6 { grid-column: span 2; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto 1fr; column-gap: 24px; }
+.abx .nob1 .b6 .k { grid-column: 1; grid-row: 1; } .abx .nob1 .b6 h3 { grid-column: 1; grid-row: 2; }
+.abx .nob1 .b6 .st { grid-column: 2; grid-row: 1 / span 2; align-self: start; justify-content: flex-end; }
+.abx .nob1 .ab-bk { grid-column: 1 / -1; grid-row: 3; align-self: end; margin-top: 18px; }
 .abx .b6 .st { display: flex; gap: 22px; flex-wrap: wrap; align-items: baseline; }
 .abx .b6 .st span { display: flex; flex-direction: column; font-size: 12.5px; }
 .abx .b5 { background: var(--n); border-color: var(--n); }
@@ -192,5 +197,6 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .abx .ab-bk .lx b { font-weight: 600; color: var(--n); }
 .abx .ab-bk .lx em { font-style: normal; color: var(--g); font-size: 12px; }
 .abx .ab-bk .lv { font-weight: 600; font-size: 13px; color: var(--n); font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) { .abx .nh-bento.nob1 { grid-template-rows: none; } .abx .nob1 .b5, .abx .nob1 .b6 { grid-column: auto; } .abx .nob1 .b6 { grid-template-columns: 1fr; } .abx .nob1 .b6 .st { grid-column: 1; grid-row: auto; justify-content: flex-start; margin-top: 10px; } .abx .nob1 .ab-bk { grid-row: auto; } }
 @media (max-width: 960px) { .abx .ab-b1 h3 { max-width: none; } .abx .ab-bk { grid-column: auto; grid-row: auto; align-self: stretch; margin-top: 14px; grid-template-columns: 1fr; } }
 </style>
