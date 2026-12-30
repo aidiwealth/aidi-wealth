@@ -1,0 +1,97 @@
+{
+ "switches": {
+  "trading": false,
+  "advisory": false,
+  "yield": false
+ },
+ "copy": {
+  "jn.hero.tag": "Track and grow your wealth in one place. Hold dollars and stablecoins, and organise your finances and goals, for professionals and families anywhere.",
+  "jn.hero.caption": "Your finances and goals, in one place.",
+  "jn.hero.biz_note": "is not a bank and does not give investment advice.",
+  "jn.meta.description": "Aidi helps you organise your finances and goals, and track and grow your wealth in one place. From The Aidi Group.",
+  "jn.meta.keywords": "Aidi, The Aidi Group, wealth platform, financial planning, net worth",
+  "jn.meta.social": "Wealth, without borders: your finances and goals, dollars and stablecoins, in one place.",
+  "jn.about.markets_label": "",
+  "jn.about.markets_title": "",
+  "jn.about.plan_title": "Built with AI, around your goals.",
+  "jn.about.advisors_body": "An independent advisor sees your whole picture, only with your permission.",
+  "jn.foot.rate_note": "",
+  "jn.foot.biz_note": "It is not a bank, does not give investment advice and does not offer, sell or solicit securities.",
+  "jn.ai.hello": "Hi there. You are speaking with Aidi AI. Ask me about Aidi: getting started, Aidi Money, your plan or linked accounts.",
+  "jn.ai.topic_markets": ""
+ },
+ "swaps": [
+  {
+   "match": ">Accounts, approvals, trades, strategies, documents and withdrawals for every client you advise. Aidi runs the platform. The advice stays yours.<",
+   "to": ">Accounts, approvals, plans, documents and withdrawals for every client you advise. Aidi runs the platform. The advice stays yours.<"
+  },
+  {
+   "match": "Accounts, approvals, trades, strategies, documents and withdrawals your clients sign for.",
+   "to": "Accounts, approvals, plans, documents and withdrawals your clients sign for."
+  },
+  {
+   "match": ">Trade<",
+   "to": ">Holdings<"
+  },
+  {
+   "match": ">Find an asset<",
+   "to": ">Find a client<"
+  },
+  {
+   "match": ">Buy 12 ABBV · Adaeze Okafor<",
+   "to": ">Withdrawal $12,000 · Adaeze Okafor<"
+  },
+  {
+   "match": ">Income strategy<",
+   "to": ">To her own Chase account<"
+  },
+  {
+   "match": ">Trim 20 NVDA · The Bello family<",
+   "to": ">Annual review · The Bello family<"
+  },
+  {
+   "match": ">Buy $25,000 SCHD · Tunde Ade<",
+   "to": ">Bank statement · Tunde Ade<"
+  },
+  {
+   "match": ">Nothing trades until you say so.<",
+   "to": ">Nothing moves until you say so.<"
+  },
+  {
+   "match": ">Buy 12 ABBV · Adaeze<",
+   "to": ">Withdrawal · Adaeze<"
+  },
+  {
+   "match": ">Trim 20 NVDA · Bello family<",
+   "to": ">Annual review · Bello family<"
+  },
+  {
+   "match": ">Buy SCHD · Tunde <",
+   "to": ">Bank statement · Tunde <"
+  },
+  {
+   "match": ">Set risk, limits, themes and what to avoid for each client. Aidi proposes trades that follow them.<",
+   "to": ">Set risk, limits, themes and what to avoid for each client. Every plan follows them.<"
+  },
+  {
+   "match": ">Trade for clients<",
+   "to": ">Client holdings<"
+  },
+  {
+   "match": ">Find an asset, place the order.<",
+   "to": ">See what each client holds.<"
+  },
+  {
+   "match": "alt=\"Schwab ETF\"",
+   "to": "alt=\"Schwab\""
+  },
+  {
+   "match": ">Over the 8% limit for one company<",
+   "to": ">Plan ready to approve<"
+  },
+  {
+   "match": ">Cash above the 6% floor<",
+   "to": ">Requested by you<"
+  }
+ ]
+}

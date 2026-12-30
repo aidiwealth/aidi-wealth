@@ -9,7 +9,7 @@
     </h1>
 
     <p class="hero-tag">
-      Trade US stocks, hold dollars and stablecoins, and follow a plan built with an adviser and AI, for professionals and families anywhere.
+      {{ C['jn.hero.tag'] }}
     </p>
 
     <div class="hero-actions">
@@ -30,7 +30,7 @@
         Let's begin
       </a>
     </div>
-    <p class="hero-disclosure">Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group. Services are provided by Aidi Wealth LLC in the United States and Aidi Technology Limited in Nigeria; disclosures are shared with clients in their jurisdiction. Aidi is not a bank: deposits, transfers, cards and stablecoin services, where offered, are provided by licensed partners, and balances are not insured deposits (<a href="/legal/disclosures" target="_blank" rel="noopener">disclosures</a>). <a href="https://business.joinaidi.com/" target="_blank" rel="noopener">Aidi Business</a>, software for companies, is provided by the same two companies and is not a bank or investment adviser.</p>
+    <p class="hero-disclosure">Investing involves risk, including loss of principal. Aidi is a brand of The Aidi Group. Services are provided by Aidi Wealth LLC in the United States and Aidi Technology Limited in Nigeria; disclosures are shared with clients in their jurisdiction. Aidi is not a bank: deposits, transfers, cards and stablecoin services, where offered, are provided by licensed partners, and balances are not insured deposits (<a href="/legal/disclosures" target="_blank" rel="noopener">disclosures</a>). <a href="https://business.joinaidi.com/" target="_blank" rel="noopener">Aidi Business</a>, software for companies, is provided by the same two companies and {{ C['jn.hero.biz_note'] }}</p>
   </div>
 
   <div class="hero-visual">
@@ -43,10 +43,15 @@
 
       <div class="video-caption">
         <p class="video-caption-text">
-          Trade US stocks, ETFs &amp; digital assets on your own terms.
+          {{ C['jn.hero.caption'] }}
         </p>
       </div>
     </div>
   </div>
 </section>
 </template>
+
+<script setup lang="ts">
+// Wording behind the compliance switches in Aidi OS, filled in when the site is built (modules/site-copy.ts).
+import C from '#site-copy'
+</script>

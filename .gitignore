@@ -28,3 +28,6 @@ yarn-error.log*
 
 # Build artifacts
 dist
+
+# Built by modules/site-copy.ts
+.site-copy

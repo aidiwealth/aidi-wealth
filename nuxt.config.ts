@@ -8,12 +8,15 @@ const LEGAL_ROUTES = ['/legal/terms', '/legal/privacy', '/legal/disclosures', '/
   ...['terms_us', 'terms_ng', 'privacy_us', 'privacy_ng', 'sla', 'customer', 'crypto'].map((c) => '/legal/agreements/' + c)]
 
 export default defineNuxtConfig({
+  // Wording behind the compliance switches in Aidi OS (back office → Settings → Compliance), read at build time.
+  modules: ['~/modules/site-copy'],
   runtimeConfig: { public: { brandfetchClientId: '', appUrl: 'https://app.joinaidi.com' } },
   compatibilityDate: '2024-11-01',
   devtools: { enabled: true },
 
   // joinaidi.com/business is forwarding pages in public/business (Aidi Business is on business.joinaidi.com); the
-  // prerender crawler must not treat them as Nuxt pages (the same for /advisors/, a static page in public/advisors).
+  // prerender crawler must not treat them as Nuxt pages (the same for /advisors/, a static page built from
+  // site-src/advisors.html by modules/site-copy.ts).
   nitro: { prerender: { ignore: ['/business', '/advisors'], routes: LEGAL_ROUTES } },
 
   // Global CSS — same brand tokens & sections from the source HTML
@@ -31,13 +34,11 @@ app: {
       // Standard SEO
       {
         name: 'description',
-        content:
-          'Trade US stocks, hold dollars and stablecoins, and follow a plan built with an adviser and AI. Aidi, from The Aidi Group.'
+        content: '' // the wording in force, from Aidi OS (modules/site-copy.ts)
       },
       {
         name: 'keywords',
-        content:
-          'Aidi, Aidi Wealth, The Aidi Group, wealth management, family office, multi-asset investing, treasury management, T-Bills, ETFs, gold custody, crypto custody, emerging markets wealth, Sacramento wealth management'
+        content: '' // the wording in force, from Aidi OS (modules/site-copy.ts)
       },
       // Open Graph (Facebook, LinkedIn, iMessage previews, etc.)
       { property: 'og:locale',          content: 'en_US' },
@@ -45,8 +46,7 @@ app: {
       { property: 'og:title',           content: 'Aidi' },
       {
         property: 'og:description',
-        content:
-          'Wealth, without borders: US stocks, dollars and stablecoins, and a plan built with an adviser and AI.'
+        content: '' // the wording in force, from Aidi OS (modules/site-copy.ts)
       },
       { property: 'og:url',             content: 'https://joinaidi.com/' },
       { property: 'og:site_name',       content: 'Aidi' },
@@ -59,8 +59,7 @@ app: {
       { name: 'twitter:title',          content: 'Aidi' },
       {
         name: 'twitter:description',
-        content:
-          'Wealth, without borders: US stocks, dollars and stablecoins, and a plan built with an adviser and AI.'
+        content: '' // the wording in force, from Aidi OS (modules/site-copy.ts)
       },
       { name: 'twitter:image',          content: 'https://joinaidi.com/og-image.png' }
     ],

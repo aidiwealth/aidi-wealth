@@ -1,13 +1,13 @@
 // "Ask Aidi AI" on joinaidi.com: the same messenger as Aidi Business, answering questions about Aidi only (getting started,
-// trading, Aidi Money, plans, linked accounts). Anyone who wants a person is pointed to a call. Conversations stay in this browser.
+// Aidi Money, plans, linked accounts). Anyone who wants a person is pointed to a call. Conversations stay in this browser.
 (function () {
   var API = 'https://business.joinaidi.com/api/public/ask', SUPPORT = 'cal.com/joinaidi/30min', KEY = 'aidi_chats', SEEN = 'aidi_ask_seen';
   var HUMAN = /\b(human|agent|person|people|someone|somebody|representative|sales|talk to|speak (to|with)|call me|phone|live chat|customer service|contact (you|support|someone|the team))\b/i;
   var HUMAN_REPLY = 'To talk to someone on the Aidi team, book a call at ' + SUPPORT + ' and we will get back to you.';
-  var HELLO = 'Hi there. You are speaking with Aidi AI. Ask me about Aidi: getting started, trading US stocks, Aidi Money, your plan or linked accounts.';
+  var HELLO = {{json:jn.ai.hello}};
   var HELP = [
     ['Getting started', 'How do I start with Aidi?'], ['Who Aidi is for', 'Who can open an Aidi account?'],
-    ['Trading', 'What can I trade with Aidi?'], ['Aidi Money', 'What is Aidi Money?'], ['Linked accounts', 'Can I see my other banks and brokerages in Aidi?'],
+    {{help:jn.ai.topic_markets:Trading}}['Aidi Money', 'What is Aidi Money?'], ['Linked accounts', 'Can I see my other banks and brokerages in Aidi?'],
     ['Your plan', 'How does the wealth plan work?'], ['Safety', 'How is my money kept safe?']
   ];
   var LINKS = [['Get started', 'https://app.joinaidi.com/aidi'], ['Sign in', 'https://app.joinaidi.com/login'], ['About Aidi', '/about'], ['Aidi Business', 'https://business.joinaidi.com/']];
@@ -171,7 +171,7 @@
     }
 
     // Questions go to the app. The first one in a while may need a quick human check (Cloudflare Turnstile): the app
-    // answers 401 "human", the page shows the check, and the retry carries its token. The app then returns a pass that
+    // answers 401 "human", the page shows the check, and the retry carries its token. The app then gives back a pass that
     // covers the next few hours, so the check does not repeat.
     var PASS = 'aidi_ask_pass';
     function send(c, token, done) {

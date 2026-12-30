@@ -29,10 +29,10 @@
       <section class="ab-w ab-sec abx">
         <span class="ab-ey">What we build</span>
         <h2 class="ab-h2">Everything in <em>one place.</em></h2>
-        <div class="nh-bento">
-          <a class="b b1 ab-b1" href="https://app.joinaidi.com/aidi"><span class="k">Trading</span><h3>US stocks, ETFs and digital assets.</h3><div class="adv-chart"><svg viewBox="0 0 520 190" preserveAspectRatio="none" class="adv-cs"><line x1="0" x2="520" y1="63" y2="63" stroke="#e7ebf0" vector-effect="non-scaling-stroke" /><line x1="0" x2="520" y1="126" y2="126" stroke="#e7ebf0" vector-effect="non-scaling-stroke" /><defs><linearGradient id="abg2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1c547d" stop-opacity=".2" /><stop offset="1" stop-color="#1c547d" stop-opacity="0" /></linearGradient></defs><polygon points="0,150.0 20,135.7 40,128.8 60,128.5 80,126.9 100,119.8 120,111.5 140,110.0 160,116.3 180,123.1 200,123.0 220,116.6 240,111.6 260,112.2 280,114.0 300,108.9 320,95.6 340,81.3 360,73.6 380,71.7 400,68.3 420,59.0 440,48.5 460,44.8 480,49.6 500,55.9 520,56.0 520,190 0,190" fill="url(#abg2)" /><polyline points="0,150.0 20,135.7 40,128.8 60,128.5 80,126.9 100,119.8 120,111.5 140,110.0 160,116.3 180,123.1 200,123.0 220,116.6 240,111.6 260,112.2 280,114.0 300,108.9 320,95.6 340,81.3 360,73.6 380,71.7 400,68.3 420,59.0 440,48.5 460,44.8 480,49.6 500,55.9 520,56.0" fill="none" stroke="#0c1a2e" stroke-width="2.4" vector-effect="non-scaling-stroke" /></svg></div><span class="st">Portfolio <b>$248,910</b> <em>▲ 12.4% this year</em></span></a>
-          <a class="b b2" href="https://app.joinaidi.com/aidi"><span class="k">Your plan</span><h3>Built with AI, checked by an advisor.</h3><ul class="g-cal"><li class="ok">Emergency fund</li><li class="ok">Retirement on track</li><li class="nx">Children's education <em>Next</em></li></ul></a>
-          <a class="b b3" href="/advisors/"><span class="k">Advisors</span><h3>A licensed advisor, if you want one.</h3><p class="adv-p">An independent advisor sees your whole picture. Nothing trades without your approval.</p><div class="g-chips"><span>Retirement</span><span>Income</span><span>Family abroad</span></div></a>
+        <div class="nh-bento" :class="{ nob1: !C['jn.about.markets_label'] }">
+          <a v-if="C['jn.about.markets_label']" class="b b1 ab-b1" href="https://app.joinaidi.com/aidi"><span class="k">{{ C['jn.about.markets_label'] }}</span><h3>{{ C['jn.about.markets_title'] }}</h3><div class="adv-chart"><svg viewBox="0 0 520 190" preserveAspectRatio="none" class="adv-cs"><line x1="0" x2="520" y1="63" y2="63" stroke="#e7ebf0" vector-effect="non-scaling-stroke" /><line x1="0" x2="520" y1="126" y2="126" stroke="#e7ebf0" vector-effect="non-scaling-stroke" /><defs><linearGradient id="abg2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1c547d" stop-opacity=".2" /><stop offset="1" stop-color="#1c547d" stop-opacity="0" /></linearGradient></defs><polygon points="0,150.0 20,135.7 40,128.8 60,128.5 80,126.9 100,119.8 120,111.5 140,110.0 160,116.3 180,123.1 200,123.0 220,116.6 240,111.6 260,112.2 280,114.0 300,108.9 320,95.6 340,81.3 360,73.6 380,71.7 400,68.3 420,59.0 440,48.5 460,44.8 480,49.6 500,55.9 520,56.0 520,190 0,190" fill="url(#abg2)" /><polyline points="0,150.0 20,135.7 40,128.8 60,128.5 80,126.9 100,119.8 120,111.5 140,110.0 160,116.3 180,123.1 200,123.0 220,116.6 240,111.6 260,112.2 280,114.0 300,108.9 320,95.6 340,81.3 360,73.6 380,71.7 400,68.3 420,59.0 440,48.5 460,44.8 480,49.6 500,55.9 520,56.0" fill="none" stroke="#0c1a2e" stroke-width="2.4" vector-effect="non-scaling-stroke" /></svg></div><span class="st">Portfolio <b>$248,910</b> <em>▲ 12.4% this year</em></span></a>
+          <a class="b b2" href="https://app.joinaidi.com/aidi"><span class="k">Your plan</span><h3>{{ C['jn.about.plan_title'] }}</h3><ul class="g-cal"><li class="ok">Emergency fund</li><li class="ok">Retirement on track</li><li class="nx">Children's education <em>Next</em></li></ul></a>
+          <a class="b b3" href="/advisors/"><span class="k">Advisors</span><h3>A licensed advisor, if you want one.</h3><p class="adv-p">{{ C['jn.about.advisors_body'] }}</p><div class="g-chips"><span>Retirement</span><span>Income</span><span>Family abroad</span></div></a>
           <a class="b b4" href="https://business.joinaidi.com/" target="_blank" rel="noopener"><span class="k">Aidi Business ↗</span><h3>An AI operating system for companies.</h3><div class="g-mail"><div class="m"><b>Board pack for Q4 is ready</b><span>Statements, runway and investor update</span></div><span class="op">MRR <b>$84.2k</b> · Runway <b>21 mo</b></span></div></a>
           <a class="b b5" href="https://app.joinaidi.com/aidi"><span class="k">Aidi Money</span><h3>Dollars, stablecoins and naira.</h3><div class="g-swap"><span class="c u">$<small>USD</small></span><span class="ar"><i class="r">→</i><i class="l">←</i></span><span class="cy"><span class="c k1 lg"><img src="https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/usdc.png" alt="USDC"></span><span class="c k2 lg"><img src="https://pub-f138f42d66b748108ebf7432c7314665.r2.dev/aidi-ventures/logos/usdt.png" alt="USDT"></span><span class="c k3">₦<small>NGN</small></span></span></div><span class="st">Pay anyone, anywhere</span></a>
           <a class="b b6" href="https://app.joinaidi.com/aidi"><span class="k">Accounts elsewhere</span><h3>Banks and brokerages in one view.</h3><span class="st"><span>Linked<b>4</b></span><span>Synced<b>Daily</b></span><span>Net worth<b>$271,850</b></span></span>
@@ -57,9 +57,9 @@
         <a href="/legal/terms">Terms of Service</a><a href="/legal/privacy">Privacy Policy</a><a href="/legal/disclosures">Disclosures</a><a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">Contact support</a></div>
       <div class="sm">
         <p>© {{ new Date().getFullYear() }} Aidi. All rights reserved. Aidi is a brand of The Aidi Group. Services are provided by Aidi Wealth LLC in the United States and Aidi Technology Limited in Nigeria.</p>
-        <p>Aidi is a financial technology and wealth company, not a bank. Deposits, transfers, cards and stablecoin services, where offered, are provided by licensed partners. Cash and stablecoin balances are not bank deposits and are not FDIC or NDIC insured. Any yield is variable and not guaranteed, and rates shown are examples. <a href="/legal/disclosures">Full disclosures</a>.</p>
+        <p>Aidi is a financial technology and wealth company, not a bank. Deposits, transfers, cards and stablecoin services, where offered, are provided by licensed partners. Cash and stablecoin balances are not bank deposits and are not FDIC or NDIC insured.{{ C['jn.foot.rate_note'] }} <a href="/legal/disclosures">Full disclosures</a>.</p>
         <p>Investing involves risk, including loss of principal. Disclosures are shared with clients in their jurisdiction. Nothing on this site is personal investment, tax or legal advice.</p>
-        <p>Aidi Business is software for companies, provided by the same two companies. It is not a bank or investment adviser and does not offer, sell or solicit securities.</p>
+        <p>Aidi Business is software for companies, provided by the same two companies. {{ C['jn.foot.biz_note'] }}</p>
         <p>Third-party names, logos and trademarks belong to their owners. They are shown for illustration only and do not indicate a partnership with, or endorsement by, those companies.</p>
         <p>For any questions, <a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">book a call</a> or write to Aidi at 6472 Camden Ave, Suite 204, San Jose, CA 95120, US.</p>
       </div>
@@ -68,6 +68,8 @@
 </template>
 
 <script setup lang="ts">
+// Wording behind the compliance switches in Aidi OS, filled in when the site is built (modules/site-copy.ts).
+import C from '#site-copy'
 useHead({ title: 'About Aidi', link: [{ rel: 'canonical', href: 'https://joinaidi.com/about' }] })
 // Real logos only (stored in R2).
 // Real logos only, from Brandfetch (NUXT_PUBLIC_BRANDFETCH_CLIENT_ID at build): square icons, so all four match. With no
@@ -130,6 +132,8 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .abx .b:hover { transform: translateY(-4px); box-shadow: 0 30px 50px -36px rgba(12,26,46,.5); }
 .abx .b h3 { margin: 4px 0 0; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.75rem; line-height: 1.15; letter-spacing: -.01em; color: var(--n); font-weight: 400; }
 .abx .b1 { grid-column: span 2; }
+/* Without the trading block (compliance switch off), Aidi Money runs the full width. */
+.abx .nob1 .b5 { grid-column: span 3; }
 .abx .b6 { grid-column: span 3; display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 48px; }
 .abx .b6 .st { display: flex; gap: 22px; flex-wrap: wrap; align-items: baseline; }
 .abx .b6 .st span { display: flex; flex-direction: column; font-size: 12.5px; }
@@ -166,7 +170,7 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .abx .g-swap .ar i { position: absolute; left: 0; right: 0; text-align: center; font-style: normal; opacity: 0; }
 .abx .g-swap .ar .r { top: -2px; animation: nhar 2.4s ease-in-out infinite; }
 .abx .g-swap .ar .l { bottom: -2px; animation: nhal 2.4s ease-in-out infinite 1.2s; }
-@media (max-width: 960px)  { .abx .nh-bento { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: auto; } .abx .b1, .abx .b6 { grid-column: auto; } .abx .b1 .k { order: -3; } .abx .b1 h3 { order: -2; } .abx .b1 .st { order: -1; position: static; justify-content: flex-start; text-align: left; flex-wrap: wrap; gap: 6px 8px; margin: 2px 0 18px; } .abx .b1 .st b { font-size: 22px; } .abx .b6 { display: flex; } .abx .b { min-height: 260px; } }
+@media (max-width: 960px)  { .abx .nh-bento { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: auto; } .abx .b1, .abx .b6, .abx .nob1 .b5 { grid-column: auto; } .abx .b1 .k { order: -3; } .abx .b1 h3 { order: -2; } .abx .b1 .st { order: -1; position: static; justify-content: flex-start; text-align: left; flex-wrap: wrap; gap: 6px 8px; margin: 2px 0 18px; } .abx .b1 .st b { font-size: 22px; } .abx .b6 { display: flex; } .abx .b { min-height: 260px; } }
 .abx .adv-chart { margin-top: auto; height: 170px; }
 .abx .adv-p { margin: 8px 0 0; font-size: 14px; line-height: 1.6; color: var(--g); max-width: 300px; }
 @keyframes nhblink { 50% { opacity: .35; } }
