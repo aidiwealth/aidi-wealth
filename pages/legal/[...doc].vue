@@ -15,7 +15,9 @@ interface Page { title: string; updated: string; intro: string; contact: string;
 // passes and the browser fills the text in once it is.
 const ok = (r: unknown): Page | null => { const x = r as Page | null; return x && typeof x === 'object' && typeof x.title === 'string' && Array.isArray(x.sections) ? x : null }
 const { data, refresh } = await useFetch<Page | null>(() => api + '/api/public/legal/' + doc.value, { key: 'legal-' + doc.value, transform: ok, default: () => null })
-onMounted(() => { refresh() })
+// After hydration (not in onMounted, where Nuxt would hand back the copy saved at build time), so the page always
+// shows the app's current text, such as partners switched on after the site was built.
+onNuxtReady(() => { refresh() })
 useHead({ title: () => (data.value?.title ?? 'Legal') + ' · Aidi', link: [{ rel: 'canonical', href: 'https://joinaidi.com' + route.path.replace(/\/$/, '') }] })
 </script>
 <template>

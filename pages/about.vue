@@ -57,7 +57,7 @@
         <a href="/legal/terms">Terms of Service</a><a href="/legal/privacy">Privacy Policy</a><a href="/legal/disclosures">Disclosures</a><a href="https://cal.com/joinaidi/30min" target="_blank" rel="noopener">Contact support</a></div>
       <div class="sm">
         <p>© {{ new Date().getFullYear() }} Aidi. All rights reserved. Aidi is a brand of The Aidi Group. Services are provided by Aidi Wealth LLC in the United States and Aidi Technology Limited in Nigeria.</p>
-        <p>Aidi is a financial technology and wealth company, not a bank. Deposits, transfers, cards and stablecoin services, where offered, are provided by licensed partners. Cash and stablecoin balances are not bank deposits and are not FDIC or NDIC insured.{{ C['jn.foot.rate_note'] }} <a href="/legal/disclosures">Full disclosures</a>.</p>
+        <p>Aidi is a financial technology and wealth company, not a bank. Deposits, transfers, cards and stablecoin services, where offered, are provided by licensed partners. Cash and stablecoin balances are not bank deposits and are not FDIC or NDIC insured.{{ C['jn.foot.rate_note'] }} <a href="/legal/disclosures">Full disclosures</a> · <a href="/legal/disclosures#licences">Licences</a>.</p>
         <p>Investing involves risk, including loss of principal. Disclosures are shared with clients in their jurisdiction. Nothing on this site is personal investment, tax or legal advice.</p>
         <p>Aidi Business is software for companies, provided by the same two companies. {{ C['jn.foot.biz_note'] }}</p>
         <p>Third-party names, logos and trademarks belong to their owners. They are shown for illustration only and do not indicate a partnership with, or endorsement by, those companies.</p>

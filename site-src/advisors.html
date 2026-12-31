@@ -185,10 +185,10 @@
       <span class="hub"><img src="/site/favicon.svg" alt=""></span></div>
   </div>
   <div class="ag-c w adv-price">
-    <h3>Free for advisors</h3>
-    <p>No subscription and no seat fees. Aidi keeps a share of the advisory fees you bill through Aidi, so we earn only when you do.</p>
-    <div class="adv-pr"><div><span>To join</span><b>$0</b><em>No monthly fee</em></div><div><span>Aidi's share</span><b data-adv-share>0%</b><em data-adv-share-note>of advisory fees you bill</em></div></div>
-    <ul><li>You set your fee with each client</li><li>Aidi bills it and pays you your share monthly</li><li>Clients see one clear fee, not two</li></ul>
+    <h3>Free to apply</h3>
+    <p>No subscription to start and no seats to buy. We agree terms with your firm when you're approved, based on how you work with clients.</p>
+    <div class="adv-pr"><div><span>To apply</span><b>Free</b><em>No commitment</em></div><div><span>Your fees</span><b>Yours</b><em>You set them with each client</em></div></div>
+    <ul><li>You set your fee with each client</li><li>Clients are billed through Aidi and see one clear fee</li><li>You're paid out monthly</li></ul>
   </div>
 </div></section>
 
@@ -208,7 +208,7 @@
   <div class="f-small">
     <p>© <span class="yr">2026</span> Aidi. All rights reserved. Aidi is a brand of The Aidi Group. Client accounts are provided by Aidi Wealth LLC in the United States and Aidi Technology Limited in Nigeria, with licensed partners.</p>
     <p>Advisors on Aidi are independent investment advisers registered with the SEC, a US state or SEC Nigeria. They give advice under their own agreements with their clients and are not employees or agents of Aidi. Aidi checks each advisor's registration before approving them and provides the platform; it does not give or supervise investment advice.</p>
-    <p>Aidi is not a bank. Balances are not bank deposits and are not FDIC or NDIC insured. Investing involves risk, including loss of principal. Figures on this page are examples. <a href="/legal/disclosures">Full disclosures</a>.</p>
+    <p>Aidi is not a bank. Balances are not bank deposits and are not FDIC or NDIC insured. Investing involves risk, including loss of principal. Figures on this page are examples. <a href="/legal/disclosures">Full disclosures</a> · <a href="/legal/disclosures#licences">Licences</a>.</p>
     <p>Third-party names, logos and trademarks belong to their owners. They are shown for illustration only and do not indicate a partnership with, or endorsement by, those companies. Logos by Brandfetch.</p>
     <p>For any questions, email <a href="mailto:advisors@joinaidi.com">advisors@joinaidi.com</a> or write to Aidi at 6472 Camden Ave, Suite 204, San Jose, CA 95120, US.</p>
   </div>
@@ -273,12 +273,6 @@ var T=[['USDC sent','Design team · 3 countries','−18,400'],['Wire received','
 .ap .code { display: flex; gap: 10px; margin-bottom: 18px; } .ap .code span { width: 58px; height: 68px; border: 1px solid #d5dbe2; display: grid; place-items: center; font-size: 26px; font-weight: 600; } .ap .acts { display: flex; gap: 12px; } .ap .acts .ap-b { font-size: 18px; padding: 14px 24px; }
 @media (max-width: 900px) { .adv-sg, .adv-steps { grid-template-columns: 1fr; } .adv-sg > div + div { border-left: 0; border-top: 1px solid var(--r); } .adv-docs { grid-column: auto; grid-row: auto; margin-top: 14px; } .adv-stage { padding: 0; } }
 </style>
-<script>
-// Aidi's share of advisory fees, as set in Aidi OS (Wealth → Settings → Advisor role); 0% until it is set.
-(function(){var b=document.querySelector('[data-adv-share]'),n=document.querySelector('[data-adv-share-note]');if(!b||!window.fetch)return;
-fetch('https://app.joinaidi.com/api/public/advisor-terms').then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.fee_share)return;var u=+d.fee_share.US||0,g=+d.fee_share.NG||0;
-if(u===g){b.textContent=u+'%'}else{b.textContent=u+'%';if(n)n.textContent='of advisory fees you bill (US) · '+g+'% in Nigeria'}}).catch(function(){})})();
-</script>
 <script>
 // Brandfetch logos (hotlinked from their CDN as their terms require; the client ID is filled in at build time). With no
 // ID, or no logo for a brand, a plain icon shows instead of a broken image.
